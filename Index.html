@@ -1,0 +1,3293 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jewel Point — Heritage Gold, BIS 750 &amp; Fine Jewellery | Aligarh</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-ivory: #FAF7F5;
+      --bg-cream: #F5EFEA;
+      --bg-blush: #F3E2DF;
+      --bg-sage: #E3EAE4;
+      --ink-obsidian: #1F1B18;
+      --ink-charcoal: #4A423C;
+      --ink-muted: #7C726B;
+      --gold-accent: #C59B76;
+      --gold-deep: #9C6F5C;
+      --border-soft: #E9DFD8;
+      --emerald: #15803D;
+      --crimson: #B91C1C;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-ivory);
+      color: var(--ink-obsidian);
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      -webkit-tap-highlight-color: transparent;
+      overflow-x: hidden;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background-color: var(--bg-ivory);
+      color: var(--ink-obsidian);
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.55;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4, .font-serif-display {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Container & Layout Helpers */
+    .container {
+      width: 100%;
+      max-width: 1280px;
+      margin-left: auto;
+      margin-right: auto;
+      padding-left: 1rem;
+      padding-right: 1rem;
+    }
+
+    @media (min-width: 640px) {
+      .container {
+        padding-left: 1.5rem;
+        padding-right: 1.5rem;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .container {
+        padding-left: 2rem;
+        padding-right: 2rem;
+      }
+    }
+
+    /* Typography & Color Utilities */
+    .text-obsidian { color: var(--ink-obsidian); }
+    .text-charcoal { color: var(--ink-charcoal); }
+    .text-muted { color: var(--ink-muted); }
+    .text-gold { color: var(--gold-deep); }
+    .text-gold-light { color: var(--gold-accent); }
+    .text-emerald { color: var(--emerald); }
+    .text-crimson { color: var(--crimson); }
+
+    .bg-ivory { background-color: var(--bg-ivory); }
+    .bg-cream { background-color: var(--bg-cream); }
+    .bg-blush { background-color: var(--bg-blush); }
+    .bg-sage { background-color: var(--bg-sage); }
+    .bg-obsidian { background-color: var(--ink-obsidian); color: #FFFFFF; }
+    .bg-white-card { background-color: #FFFFFF; }
+
+    .border-soft { border-color: var(--border-soft); }
+    .border-gold { border-color: var(--gold-accent); }
+
+    /* Buttons & Inputs */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      border-radius: 9999px;
+      font-weight: 600;
+      font-size: 0.875rem;
+      line-height: 1.2;
+      padding: 0.75rem 1.35rem;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease, transform 0.12s ease;
+      text-decoration: none;
+      min-height: 44px;
+    }
+
+    .btn:active {
+      transform: scale(0.985);
+    }
+
+    .btn:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    .btn-primary {
+      background-color: var(--ink-obsidian);
+      color: #FFFFFF;
+      border-color: var(--ink-obsidian);
+    }
+
+    .btn-primary:hover:not(:disabled) {
+      background-color: #342C26;
+    }
+
+    .btn-gold {
+      background-color: var(--gold-deep);
+      color: #FFFFFF;
+      border-color: var(--gold-deep);
+    }
+
+    .btn-gold:hover:not(:disabled) {
+      background-color: #845B49;
+    }
+
+    .btn-outline {
+      background-color: #FFFFFF;
+      color: var(--ink-obsidian);
+      border-color: var(--border-soft);
+    }
+
+    .btn-outline:hover:not(:disabled) {
+      border-color: var(--gold-accent);
+      background-color: var(--bg-cream);
+    }
+
+    .btn-sage {
+      background-color: var(--bg-sage);
+      color: var(--ink-obsidian);
+      border-color: #C8D5CA;
+    }
+
+    .btn-sage:hover:not(:disabled) {
+      background-color: #D5E0D7;
+    }
+
+    .input-field, .select-field {
+      width: 100%;
+      max-width: 100%;
+      min-width: 0;
+      display: block;
+      box-sizing: border-box;
+      border-radius: 0.75rem;
+      border: 1px solid var(--border-soft);
+      background-color: #FFFFFF;
+      color: var(--ink-obsidian);
+      font-family: inherit;
+      font-size: 0.9rem;
+      line-height: 1.25;
+      text-align: left;
+      padding: 0.65rem 0.85rem;
+      min-height: 42px;
+      height: 42px;
+      -webkit-appearance: none;
+      appearance: none;
+      outline: none;
+      transition: border-color 0.15s ease;
+    }
+
+    input[type="date"].input-field {
+      width: 100%;
+      max-width: 100%;
+      min-width: 0;
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      text-align: left;
+      height: 42px;
+      min-height: 42px;
+      padding: 0 0.85rem;
+      overflow: hidden;
+    }
+
+    input[type="date"].input-field::-webkit-date-and-time-value {
+      text-align: left;
+      min-height: 1.4em;
+      margin: 0;
+      padding: 0;
+    }
+
+    .input-field:focus, .select-field:focus {
+      border-color: var(--gold-deep);
+    }
+
+    .input-field::placeholder {
+      color: #C5BDB6;
+      opacity: 1;
+      pointer-events: none;
+      user-select: none;
+    }
+
+    /* OTP Single-Digit Boxes */
+    .otp-digit-input {
+      width: 44px;
+      height: 48px;
+      border-radius: 0.75rem;
+      border: 1.5px solid var(--border-soft);
+      background-color: #FFFFFF;
+      color: var(--ink-obsidian);
+      font-family: inherit;
+      font-size: 1.25rem;
+      font-weight: 700;
+      text-align: center;
+      outline: none;
+      transition: border-color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .otp-digit-input:focus {
+      border-color: var(--gold-deep);
+      background-color: #FFFDFB;
+    }
+
+    /* Cards & Subtle Borders */
+    .card {
+      background-color: #FFFFFF;
+      border: 1px solid var(--border-soft);
+      border-radius: 1.25rem;
+      box-shadow: 0 4px 20px -6px rgba(31, 27, 24, 0.05);
+    }
+
+    .card-soft {
+      background-color: var(--bg-cream);
+      border: 1px solid var(--border-soft);
+      border-radius: 1.25rem;
+    }
+
+    .pill-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.3rem 0.75rem;
+      border-radius: 9999px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      background-color: var(--bg-cream);
+      color: var(--gold-deep);
+      border: 1px solid var(--border-soft);
+    }
+
+    /* Header & Ticker */
+    .bullion-ticker {
+      background-color: var(--bg-cream);
+      border-bottom: 1px solid var(--border-soft);
+      font-size: 0.78rem;
+      color: var(--ink-charcoal);
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background-color: rgba(250, 247, 245, 0.98);
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .nav-link {
+      background: transparent;
+      border: none;
+      font-family: inherit;
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--ink-charcoal);
+      cursor: pointer;
+      padding: 0.45rem 0.25rem;
+      transition: color 0.15s ease;
+      white-space: nowrap;
+    }
+
+    .nav-link:hover {
+      color: var(--gold-deep);
+    }
+
+    /* Rate Flash Highlight without heavy blur or layout shift */
+    @keyframes flashSoft {
+      0% { background-color: rgba(197, 155, 118, 0.22); }
+      100% { background-color: transparent; }
+    }
+
+    .rate-flash {
+      animation: flashSoft 0.7s ease-out;
+      border-radius: 0.35rem;
+    }
+
+    /* Modal Backdrop (No backdrop-filter for zero-lag mobile rendering) */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background-color: rgba(31, 27, 24, 0.56);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+      overflow-y: auto;
+    }
+
+    .modal-backdrop.hidden {
+      display: none;
+    }
+
+    /* Mobile Drawer */
+    .drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 90;
+      background-color: rgba(31, 27, 24, 0.45);
+    }
+
+    .drawer-backdrop.hidden {
+      display: none;
+    }
+
+    .drawer-panel {
+      position: fixed;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 95;
+      width: min(85vw, 340px);
+      background-color: var(--bg-ivory);
+      border-left: 1px solid var(--border-soft);
+      padding: 1.5rem;
+      overflow-y: auto;
+      transition: transform 0.2s ease;
+    }
+
+    .drawer-panel.closed {
+      transform: translateX(100%);
+    }
+
+    .drawer-panel.open {
+      transform: translateX(0);
+    }
+
+    /* Toast Notification */
+    #toast-container {
+      position: fixed;
+      bottom: 1.25rem;
+      right: 1.25rem;
+      z-index: 220;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      pointer-events: none;
+    }
+
+    .toast-item {
+      pointer-events: auto;
+      background-color: var(--ink-obsidian);
+      color: #FFFFFF;
+      border: 1px solid rgba(197, 155, 118, 0.45);
+      border-radius: 0.9rem;
+      padding: 0.75rem 1rem;
+      font-size: 0.82rem;
+      font-weight: 500;
+      box-shadow: 0 10px 25px -5px rgba(31, 27, 24, 0.25);
+      max-width: 340px;
+    }
+
+    /* Responsive Grid Utilities */
+    .grid-2 { display: grid; grid-template-columns: 1fr; gap: 1.25rem; }
+    .grid-3 { display: grid; grid-template-columns: 1fr; gap: 1.25rem; }
+    .grid-4 { display: grid; grid-template-columns: 1fr; gap: 1.25rem; }
+
+    @media (min-width: 640px) {
+      .grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    @media (min-width: 768px) {
+      .grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+
+    @media (min-width: 1024px) {
+      .grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    }
+
+    .hidden { display: none !important; }
+  </style>
+</head>
+<body class="bg-ivory text-obsidian">
+
+  <!-- MAIN NAVIGATION HEADER -->
+  <header class="site-header">
+    <div class="container" style="display:flex; align-items:center; justify-content:space-between; height:68px; gap:0.75rem;">
+      <!-- Single-Line Brand Wordmark (No Header Logo Icon) -->
+      <button type="button" onclick="navigateTo('home')" style="background:none; border:none; padding:0; cursor:pointer; text-align:left; flex-shrink:0;">
+        <span class="font-serif-display" style="font-size:clamp(1.25rem, 3.6vw, 1.85rem); font-weight:600; letter-spacing:0.14em; color:var(--ink-obsidian); white-space:nowrap; display:block; line-height:1;">
+          JEWEL POINT
+        </span>
+      </button>
+
+      <!-- Desktop Navigation Links -->
+      <nav aria-label="Primary Navigation" style="display:none; align-items:center; gap:1.35rem;" class="desktop-nav">
+        <button type="button" onclick="navigateTo('home', 'collections')" class="nav-link">Collections</button>
+        <button type="button" onclick="navigateTo('know-what-you-buy')" class="nav-link">Know What You Buy</button>
+        <button type="button" onclick="navigateTo('catalogue')" class="nav-link">Catalogue</button>
+        <button type="button" onclick="navigateTo('home', 'rates')" class="nav-link">Live Rates</button>
+        <button type="button" onclick="navigateTo('home', 'visit-us')" class="nav-link">Visit Showroom</button>
+      </nav>
+
+      <!-- Right Action Controls (No Store Admin Button in Top Bar; Inquiry Cart Present) -->
+      <div style="display:flex; align-items:center; gap:0.5rem; flex-shrink:0;">
+        <button type="button" onclick="openCartModal()" class="btn btn-outline" style="padding:0.5rem 0.85rem; min-height:40px; font-size:0.8rem;" aria-label="Open Inquiry Cart">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7V5a3 3 0 0 1 6 0v2"/></svg>
+          <span>Enquiry</span>
+          <span id="cart-badge" class="tabular-nums" style="background:var(--gold-deep); color:#FFFFFF; border-radius:9999px; padding:0.1rem 0.48rem; font-size:0.72rem; font-weight:700;">0</span>
+        </button>
+
+        <button type="button" onclick="openDrawer()" class="btn btn-outline" style="padding:0.5rem 0.7rem; min-height:40px;" aria-label="Open Menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <style>
+    @media (min-width: 900px) {
+      .desktop-nav { display: flex !important; }
+    }
+  </style>
+
+  <!-- MOBILE / SLIDE DRAWER -->
+  <div id="drawer-backdrop" class="drawer-backdrop hidden" onclick="closeDrawer()"></div>
+  <aside id="mobile-drawer" class="drawer-panel closed" aria-label="Menu Drawer">
+    <div style="display:flex; align-items:center; justify-content:space-between; padding-bottom:1rem; border-bottom:1px solid var(--border-soft);">
+      <span class="font-serif-display" style="font-size:1.35rem; font-weight:600; letter-spacing:0.12em;">JEWEL POINT</span>
+      <button type="button" onclick="closeDrawer()" class="btn btn-outline" style="padding:0.35rem 0.65rem; min-height:36px;">✕</button>
+    </div>
+
+    <div style="display:flex; flex-direction:column; gap:0.5rem; margin-top:1.25rem;">
+      <button type="button" onclick="closeDrawer(); navigateTo('home');" class="btn btn-outline" style="justify-content:flex-start;">Home</button>
+      <button type="button" onclick="closeDrawer(); navigateTo('know-what-you-buy');" class="btn btn-outline" style="justify-content:flex-start;">Know What You Buy (Guide)</button>
+      <button type="button" onclick="closeDrawer(); navigateTo('catalogue');" class="btn btn-outline" style="justify-content:flex-start;">Full Jewellery Catalogue</button>
+      <button type="button" onclick="closeDrawer(); navigateTo('home', 'rates');" class="btn btn-outline" style="justify-content:flex-start;">Live Bullion Rates &amp; Estimator</button>
+      <button type="button" onclick="closeDrawer(); openAppointmentModal();" class="btn btn-outline" style="justify-content:flex-start;">Book Private Viewing</button>
+      <button type="button" onclick="closeDrawer(); openCartModal();" class="btn btn-outline" style="justify-content:flex-start;">
+        Enquiry List (<span id="drawer-cart-count">0</span>)
+      </button>
+      <div style="height:1px; background:var(--border-soft); margin:0.5rem 0;"></div>
+      <button type="button" onclick="closeDrawer(); openAdminOtpModal();" class="btn btn-gold" style="justify-content:flex-start;">
+        Store Admin (OTP Login)
+      </button>
+    </div>
+
+    <div class="card-soft" style="margin-top:1.5rem; padding:1rem; font-size:0.8rem; color:var(--ink-charcoal);">
+      <div style="font-weight:700; color:var(--ink-obsidian); margin-bottom:0.25rem;">Gyan Sarover Showroom</div>
+      <div>100ft Road, Gyan Sarover, Aligarh, UP</div>
+      <div style="margin-top:0.25rem;">Wed–Mon: 11:00 AM – 8:30 PM (Closed Tue)</div>
+    </div>
+  </aside>
+
+  <!-- ===================================================================== -->
+  <!-- VIEW 1: HOME PAGE                                                     -->
+  <!-- ===================================================================== -->
+  <main id="view-home">
+
+    <!-- HERO SECTION -->
+    <section style="padding:2.25rem 0 2.5rem;">
+      <div class="container">
+        <div class="grid-2" style="align-items:center; gap:2rem;">
+          <!-- Left Editorial Column -->
+          <div>
+            <div class="pill-badge" style="margin-bottom:1rem;">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l2.6 6.8L22 11l-7.4 2.2L12 20l-2.6-6.8L2 11l7.4-2.2L12 2z"/></svg>
+              BIS 750 Hallmarked &amp; HUID Certified
+            </div>
+
+            <h1 class="font-serif-display" style="font-size:clamp(2.35rem, 5.5vw, 3.85rem); font-weight:600; line-height:1.08; margin:0 0 1rem; color:var(--ink-obsidian);">
+              Jewel Point — <span style="font-style:italic; font-weight:400; color:var(--gold-deep);">Crafting Timeless Heritage</span> &amp; Modern Brilliance
+            </h1>
+
+            <p style="font-size:0.98rem; color:var(--ink-charcoal); max-width:36rem; margin:0 0 1.5rem;">
+              Discover bespoke 18ct hallmarked gold heirlooms, pure 24ct bullion, and AIB Retail 999 hallmarked silver ornaments at Aligarh's trusted jewellery destination on 100ft Road, Gyan Sarover.
+            </p>
+
+            <div style="display:flex; flex-wrap:wrap; gap:0.75rem; margin-bottom:1.5rem;">
+              <button type="button" onclick="navigateTo('catalogue')" class="btn btn-primary">
+                Explore Catalogue →
+              </button>
+              <button type="button" onclick="openAppointmentModal()" class="btn btn-outline">
+                Book Private Viewing
+              </button>
+              <button type="button" onclick="requestWhatsAppConfirmation('general', { title: 'General Jewellery & Rate Enquiry' })" class="btn btn-sage">
+                WhatsApp Concierge
+              </button>
+            </div>
+
+            <div style="display:flex; flex-wrap:wrap; gap:1rem 1.5rem; font-size:0.8rem; color:var(--ink-muted);">
+              <span>✓ 100% BIS 750 HUID Hallmarked</span>
+              <span>✓ Transparent Rate Breakdown</span>
+              <span>✓ Gyan Sarover, 100ft Road</span>
+            </div>
+          </div>
+
+          <!-- Right Visual Showcase Card (Pure Vector/Gradient Art, Zero External Image Dependency) -->
+          <div class="card" style="overflow:hidden; background:linear-gradient(145deg, #F5EFEA 0%, #F3E2DF 55%, #FAF7F5 100%); padding:1.5rem;">
+            <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:1rem;">
+              <span class="pill-badge" style="background:#FFFFFF;">Aligarh Atelier</span>
+              <span style="font-size:0.78rem; font-weight:600; color:var(--gold-deep);">18ct • 24ct • Silver</span>
+            </div>
+
+            <div style="background:#FFFFFF; border:1px solid var(--border-soft); border-radius:1rem; padding:1.5rem; text-align:center;">
+              <svg viewBox="0 0 260 130" style="width:100%; max-width:280px; height:auto; margin:0 auto 0.75rem; display:block;" aria-label="Jewel Point Fine Jewellery Emblem">
+                <defs>
+                  <linearGradient id="heroGoldGrad" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#DFBE9B"/>
+                    <stop offset="55%" stop-color="#C59B76"/>
+                    <stop offset="100%" stop-color="#9C6F5C"/>
+                  </linearGradient>
+                </defs>
+                <ellipse cx="130" cy="68" rx="76" ry="38" fill="none" stroke="url(#heroGoldGrad)" stroke-width="3.5"/>
+                <ellipse cx="130" cy="68" rx="68" ry="31" fill="none" stroke="#E9DFD8" stroke-width="1.2" stroke-dasharray="4 3"/>
+                <polygon points="130,14 143,28 130,42 117,28" fill="#F3E2DF" stroke="#9C6F5C" stroke-width="1.5"/>
+                <circle cx="130" cy="68" r="14" fill="#FAF7F5" stroke="#C59B76" stroke-width="1.5"/>
+                <text x="130" y="72" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="13" font-weight="700" fill="#9C6F5C">JP</text>
+              </svg>
+              <div class="font-serif-display" style="font-size:1.5rem; font-weight:600; color:var(--ink-obsidian);">
+                Hallmarked Craftsmanship
+              </div>
+              <p style="font-size:0.84rem; color:var(--ink-charcoal); margin:0.35rem 0 0;">
+                Every piece is weighed on calibrated digital scales and billed with transparent purity &amp; tax clarity.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LIVE BULLION RATES & QUICK VALUE ESTIMATOR SECTION -->
+    <section id="rates" style="padding:2rem 0 2.5rem; background-color:var(--bg-cream); border-top:1px solid var(--border-soft); border-bottom:1px solid var(--border-soft);">
+      <div class="container">
+        <div style="display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:1rem; margin-bottom:1.5rem;">
+          <div>
+            <div class="pill-badge" style="background:#FFFFFF; margin-bottom:0.5rem;">Live Bullion Desk • Aligarh</div>
+            <h2 class="font-serif-display" style="font-size:clamp(1.85rem, 4vw, 2.6rem); font-weight:600; margin:0; color:var(--ink-obsidian);">
+              Live Gold &amp; Silver Rates
+            </h2>
+          </div>
+          <div style="font-size:0.82rem; color:var(--ink-charcoal);" class="tabular-nums">
+            <span>Last Tick: <strong id="card-live-clock">18:31:00</strong></span>
+            <span style="margin:0 0.4rem; color:var(--border-soft);">|</span>
+            <span id="rate-status-badge" class="text-emerald" style="font-weight:600;">● Live Feed Active</span>
+          </div>
+        </div>
+
+        <div class="grid-2" style="align-items:start; gap:1.5rem;">
+          <!-- Left: Rate Cards -->
+          <div style="display:flex; flex-direction:column; gap:0.85rem;">
+            <!-- 24ct Rate Card -->
+            <div class="card" style="padding:1.1rem 1.25rem; display:flex; align-items:center; justify-content:space-between; gap:1rem;">
+              <div>
+                <div style="font-weight:700; font-size:1rem; color:var(--ink-obsidian);">24ct Standard Gold</div>
+                <div class="tabular-nums" style="font-size:0.8rem; color:var(--ink-muted);">
+                  999 Purity • <span id="card-24k-per-gram">₹13,341</span>/g (per 10g)
+                </div>
+              </div>
+              <div style="text-align:right;" class="tabular-nums">
+                <div id="card-24k" style="font-size:1.25rem; font-weight:700; color:var(--ink-obsidian);">₹1,33,407</div>
+                <div style="font-size:0.75rem; font-weight:700;" id="card-24k-dir" class="text-emerald">▲ Live</div>
+              </div>
+            </div>
+
+            <!-- 18ct Rate Card -->
+            <div class="card" style="padding:1.1rem 1.25rem; display:flex; align-items:center; justify-content:space-between; gap:1rem; background-color:#FFFDFC;">
+              <div>
+                <div style="font-weight:700; font-size:1rem; color:var(--ink-obsidian);">18ct Hallmarked Gold</div>
+                <div class="tabular-nums" style="font-size:0.8rem; color:var(--ink-muted);">
+                  BIS 750 HUID • <span id="card-18k-per-gram">₹10,005</span>/g (per 10g)
+                </div>
+              </div>
+              <div style="text-align:right;" class="tabular-nums">
+                <div id="card-18k" style="font-size:1.25rem; font-weight:700; color:var(--gold-deep);">₹1,00,054</div>
+                <div style="font-size:0.75rem; font-weight:700;" id="card-18k-dir" class="text-crimson">▼ Live</div>
+              </div>
+            </div>
+
+            <!-- Silver Rate Card -->
+            <div class="card" style="padding:1.1rem 1.25rem; display:flex; align-items:center; justify-content:space-between; gap:1rem;">
+              <div>
+                <div style="font-weight:700; font-size:1rem; color:var(--ink-obsidian);">Silver</div>
+                <div class="tabular-nums" style="font-size:0.8rem; color:var(--ink-muted);">
+                  AIB Retail 999 • <span id="card-silver-per-gram">₹157.81</span>/g (per 1 kg)
+                </div>
+              </div>
+              <div style="text-align:right;" class="tabular-nums">
+                <div id="card-silver" style="font-size:1.25rem; font-weight:700; color:var(--ink-obsidian);">₹1,57,809</div>
+                <div style="font-size:0.75rem; font-weight:700;" id="card-silver-dir" class="text-emerald">▲ Live</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Quick Value Estimator -->
+          <div class="card" style="padding:1.35rem;">
+            <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:0.5rem; margin-bottom:1rem;">
+              <div style="display:flex; align-items:center; gap:0.45rem;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#9C6F5C" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="11" x2="10" y2="11"/><line x1="14" y1="11" x2="16" y2="11"/><line x1="8" y1="15" x2="10" y2="15"/><line x1="14" y1="15" x2="16" y2="15"/></svg>
+                <span style="font-size:0.78rem; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:var(--gold-deep);">
+                  Quick Value Estimator
+                </span>
+              </div>
+
+              <button type="button" onclick="lockRateOnWhatsApp()" style="background:none; border:none; padding:0; cursor:pointer; font-size:0.8rem; font-weight:700; color:var(--emerald); display:inline-flex; align-items:center; gap:0.3rem;">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+                Lock Rate on WhatsApp
+              </button>
+            </div>
+
+            <div class="grid-2" style="gap:0.85rem; margin-bottom:1rem;">
+              <div>
+                <label for="est-category" style="display:block; font-size:0.78rem; font-weight:600; color:var(--ink-charcoal); margin-bottom:0.35rem;">
+                  Metal &amp; Purity
+                </label>
+                <select id="est-category" class="select-field" onchange="calculateQuickEstimate()">
+                  <option value="18ct" selected>18ct Gold (BIS 750)</option>
+                  <option value="24ct">24ct Gold (999)</option>
+                  <option value="Silver">Silver (AIB Retail 999)</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="est-weight" style="display:block; font-size:0.78rem; font-weight:600; color:var(--ink-charcoal); margin-bottom:0.35rem;">
+                  Net Weight (grams)
+                </label>
+                <input id="est-weight" type="number" step="0.01" min="0" value="0" placeholder="0" class="input-field tabular-nums" oninput="calculateQuickEstimate()" />
+              </div>
+            </div>
+
+            <div class="card-soft" style="padding:1rem;">
+              <div style="display:flex; align-items:baseline; justify-content:space-between; gap:0.75rem; margin-bottom:0.5rem;">
+                <span id="est-summary-label" style="font-size:0.8rem; font-weight:600; color:var(--ink-charcoal);">
+                  Estimated Value (8.5% Making + 3% GST):
+                </span>
+                <span id="est-total" class="tabular-nums" style="font-size:1.45rem; font-weight:700; color:var(--ink-obsidian);">
+                  ₹0
+                </span>
+              </div>
+              <div id="est-breakdown" class="tabular-nums" style="font-size:0.78rem; color:var(--ink-muted); border-top:1px solid var(--border-soft); padding-top:0.5rem;">
+                Rate: ₹10,005/g • Base: ₹0 • +8.5% Making: ₹0 • +3% GST: ₹0
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- "KNOW WHAT YOU BUY" SECTION (PLACED ABOVE CURATED ATELIERS) -->
+    <section id="know-what-you-buy-home" style="padding:2.75rem 0 1.25rem;">
+      <div class="container">
+        <div class="card" style="padding:1.5rem; background:linear-gradient(125deg, #FFFFFF 0%, #F5EFEA 70%, #F3E2DF 100%); border-color:#DFCFC4;">
+          <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem; margin-bottom:1.25rem;">
+            <div>
+              <div class="pill-badge" style="background:#FFFFFF; margin-bottom:0.45rem;">Buyer's Clarity Guide</div>
+              <h2 class="font-serif-display" style="font-size:clamp(1.9rem, 4.2vw, 2.75rem); font-weight:600; margin:0; color:var(--ink-obsidian);">
+                Know What You Buy
+              </h2>
+              <p style="font-size:0.92rem; color:var(--ink-charcoal); margin:0.35rem 0 0; max-width:44rem;">
+                Understand gold carats, chain lengths and link styles, solid vs. hollow construction, and exact churi (bangle) sizing with clear visual guides before you purchase.
+              </p>
+            </div>
+
+            <button type="button" onclick="navigateTo('know-what-you-buy')" class="btn btn-gold">
+              Open Complete Guide →
+            </button>
+          </div>
+
+          <div class="grid-4" style="gap:0.9rem;">
+            <button type="button" onclick="openGuideSection('carats')" class="card" style="padding:1rem; text-align:left; cursor:pointer; background:#FFFFFF;">
+              <div style="font-size:0.72rem; font-weight:700; text-transform:uppercase; letter-spacing:0.08em; color:var(--gold-deep);">01 • Purity</div>
+              <div class="font-serif-display" style="font-size:1.3rem; font-weight:600; margin:0.2rem 0; color:var(--ink-obsidian);">Gold Carats Explained</div>
+              <div style="font-size:0.8rem; color:var(--ink-muted);">24ct (99.9%) vs. 18ct BIS 750 (75%) in plain terms.</div>
+            </button>
+
+            <button type="button" onclick="openGuideSection('chains')" class="card" style="padding:1rem; text-align:left; cursor:pointer; background:#FFFFFF;">
+              <div style="font-size:0.72rem; font-weight:700; text-transform:uppercase; letter-spacing:0.08em; color:var(--gold-deep);">02 • Chains</div>
+              <div class="font-serif-display" style="font-size:1.3rem; font-weight:600; margin:0.2rem 0; color:var(--ink-obsidian);">Perfect Gold Chain</div>
+              <div style="font-size:0.8rem; color:var(--ink-muted);">14"–30" drape, mm width, and Open vs. Dense links.</div>
+            </button>
+
+            <button type="button" onclick="openGuideSection('solid-hollow')" class="card" style="padding:1rem; text-align:left; cursor:pointer; background:#FFFFFF;">
+              <div style="font-size:0.72rem; font-weight:700; text-transform:uppercase; letter-spacing:0.08em; color:var(--gold-deep);">03 • Build</div>
+              <div class="font-serif-display" style="font-size:1.3rem; font-weight:600; margin:0.2rem 0; color:var(--ink-obsidian);">Solid vs. Hollow Gold</div>
+              <div style="font-size:0.8rem; color:var(--ink-muted);">Compare weight, durability, and chain gram estimates.</div>
+            </button>
+
+            <button type="button" onclick="openGuideSection('churi-size')" class="card" style="padding:1rem; text-align:left; cursor:pointer; background:#FFFFFF;">
+              <div style="font-size:0.72rem; font-weight:700; text-transform:uppercase; letter-spacing:0.08em; color:var(--gold-deep);">04 • Bangles</div>
+              <div class="font-serif-display" style="font-size:1.3rem; font-weight:600; margin:0.2rem 0; color:var(--ink-obsidian);">Gold Churi Size Chart</div>
+              <div style="font-size:0.8rem; color:var(--ink-muted);">4-step hand &amp; inner diameter guide (2-2 to 2-8).</div>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CURATED ATELIERS / SIGNATURE COLLECTIONS SECTION -->
+    <section id="collections" style="padding:2rem 0 2.5rem;">
+      <div class="container">
+        <div style="display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:1rem; margin-bottom:1.5rem;">
+          <div>
+            <div class="pill-badge" style="margin-bottom:0.45rem;">Curated Jewellery</div>
+            <h2 class="font-serif-display" style="font-size:clamp(1.9rem, 4.2vw, 2.75rem); font-weight:600; margin:0; color:var(--ink-obsidian);">
+              Signature Collections
+            </h2>
+          </div>
+          <button type="button" onclick="navigateTo('catalogue')" class="btn btn-outline">
+            View Full Catalogue →
+          </button>
+        </div>
+
+        <div id="featured-collections-grid" class="grid-3"></div>
+      </div>
+    </section>
+
+    <!-- FEATURED PIECES & LIVE PRICING PREVIEW -->
+    <section style="padding:1.5rem 0 2.75rem;">
+      <div class="container">
+        <div style="display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:1rem; margin-bottom:1.25rem;">
+          <div>
+            <h3 class="font-serif-display" style="font-size:clamp(1.65rem, 3.4vw, 2.25rem); font-weight:600; margin:0; color:var(--ink-obsidian);">
+              Featured Showroom Pieces
+            </h3>
+            <p style="font-size:0.88rem; color:var(--ink-muted); margin:0.25rem 0 0;">
+              Live estimated prices update every second with current Aligarh bullion rates.
+            </p>
+          </div>
+          <button type="button" onclick="navigateTo('catalogue')" class="btn btn-primary">
+            Browse All Pieces
+          </button>
+        </div>
+
+        <div id="home-featured-products" class="grid-4"></div>
+      </div>
+    </section>
+
+    <!-- VISIT SHOWROOM / GYAN SAROVER ALIGARH -->
+    <section id="visit-us" style="padding:2.5rem 0 3rem; background-color:var(--bg-cream); border-top:1px solid var(--border-soft);">
+      <div class="container">
+        <div class="grid-2" style="gap:1.5rem; align-items:stretch;">
+          <div class="card" style="padding:1.5rem;">
+            <div class="pill-badge" style="margin-bottom:0.5rem;">Visit Showroom</div>
+            <h2 class="font-serif-display" style="font-size:2rem; font-weight:600; margin:0 0 0.75rem; color:var(--ink-obsidian);">
+              Jewel Point — Gyan Sarover, Aligarh
+            </h2>
+            <p style="font-size:0.9rem; color:var(--ink-charcoal); margin:0 0 1.25rem;">
+              Experience private consultations, live gold purity testing, and curated bridal &amp; daily-wear collections on 100ft Road.
+            </p>
+
+            <div style="display:flex; flex-direction:column; gap:0.85rem; font-size:0.88rem; color:var(--ink-charcoal);">
+              <div style="display:flex; align-items:flex-start; gap:0.65rem;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#9C6F5C" stroke-width="2" style="flex-shrink:0; margin-top:2px;"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>
+                <div>
+                  <strong>Address:</strong> 100ft Road, Gyan Sarover, Aligarh, Uttar Pradesh
+                </div>
+              </div>
+
+              <div style="display:flex; align-items:flex-start; gap:0.65rem;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#9C6F5C" stroke-width="2" style="flex-shrink:0; margin-top:2px;"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                <div>
+                  <strong>Showroom Hours:</strong> Wednesday – Monday, 11:00 AM – 8:30 PM<br/>
+                  <span style="color:var(--crimson); font-weight:600;">Weekly Off: Every Tuesday</span>
+                </div>
+              </div>
+
+              <div style="display:flex; align-items:flex-start; gap:0.65rem;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#9C6F5C" stroke-width="2" style="flex-shrink:0; margin-top:2px;"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.81.37 1.6.72 2.34a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.74.35 1.53.6 2.34.72A2 2 0 0 1 22 16.92z"/></svg>
+                <div>
+                  <strong>Concierge &amp; WhatsApp:</strong> +91 90456 19410, +91 75009 85181
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="card" style="padding:1.5rem; display:flex; flex-direction:column; justify-content:space-between; background:#FFFFFF;">
+            <div>
+              <div class="pill-badge" style="margin-bottom:0.5rem;">Concierge &amp; Appointments</div>
+              <h3 class="font-serif-display" style="font-size:1.75rem; font-weight:600; margin:0 0 0.5rem; color:var(--ink-obsidian);">
+                Reserve a Private Viewing or Lock Today's Rate
+              </h3>
+              <p style="font-size:0.88rem; color:var(--ink-charcoal); margin:0 0 1.25rem;">
+                Schedule a dedicated showroom appointment (Wednesday to Monday; Tuesdays closed) or confirm your rate directly via WhatsApp with our Aligarh desk.
+              </p>
+            </div>
+
+            <div style="display:flex; flex-wrap:wrap; gap:0.75rem;">
+              <button type="button" onclick="openAppointmentModal()" class="btn btn-primary">
+                Book Private Viewing
+              </button>
+              <button type="button" onclick="requestWhatsAppConfirmation('general', { title: 'Showroom Visit & Rate Enquiry' })" class="btn btn-sage">
+                Message on WhatsApp
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- VIEW 2: KNOW WHAT YOU BUY (DEDICATED ILLUSTRATED BUYER'S GUIDE PAGE)  -->
+  <!-- ===================================================================== -->
+  <section id="view-know-what-you-buy" class="hidden" style="padding:2rem 0 3.25rem;">
+    <div class="container">
+      <!-- Top Back Bar -->
+      <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:0.75rem; margin-bottom:1.5rem;">
+        <button type="button" onclick="navigateBackToHome()" class="btn btn-outline">
+          ← Back to Home
+        </button>
+
+        <div style="display:flex; flex-wrap:wrap; gap:0.45rem;">
+          <button type="button" onclick="scrollToGuideBlock('guide-carats')" class="btn btn-outline" style="padding:0.45rem 0.85rem; min-height:36px; font-size:0.78rem;">Carats</button>
+          <button type="button" onclick="scrollToGuideBlock('guide-chains')" class="btn btn-outline" style="padding:0.45rem 0.85rem; min-height:36px; font-size:0.78rem;">Chains</button>
+          <button type="button" onclick="scrollToGuideBlock('guide-solid-hollow')" class="btn btn-outline" style="padding:0.45rem 0.85rem; min-height:36px; font-size:0.78rem;">Solid vs Hollow</button>
+          <button type="button" onclick="scrollToGuideBlock('guide-churi-size')" class="btn btn-outline" style="padding:0.45rem 0.85rem; min-height:36px; font-size:0.78rem;">Churi Size</button>
+        </div>
+      </div>
+
+      <!-- Page Header -->
+      <div class="card" style="padding:1.65rem; background:linear-gradient(130deg, #FFFFFF 0%, #F5EFEA 65%, #F3E2DF 100%); margin-bottom:1.75rem;">
+        <div class="pill-badge" style="background:#FFFFFF; margin-bottom:0.5rem;">Jewel Point Buyer's Guide • Aligarh</div>
+        <h1 class="font-serif-display" style="font-size:clamp(2.1rem, 4.8vw, 3.25rem); font-weight:600; margin:0 0 0.5rem; color:var(--ink-obsidian);">
+          Know What You Buy
+        </h1>
+        <p style="font-size:0.95rem; color:var(--ink-charcoal); margin:0; max-width:48rem;">
+          Easy-to-understand explanations and visual illustrations for gold carats, chain lengths and link styles, solid vs. hollow construction, and bangle (churi) sizing.
+        </p>
+      </div>
+
+      <!-- 1. GOLD CARATS EXPLAINED -->
+      <div id="guide-carats" class="card" style="padding:1.5rem; margin-bottom:1.5rem;">
+        <div style="display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:0.5rem; margin-bottom:1rem;">
+          <div>
+            <span class="pill-badge" style="margin-bottom:0.35rem;">Section 01 • Purity &amp; Caratage</span>
+            <h2 class="font-serif-display" style="font-size:1.95rem; font-weight:600; margin:0; color:var(--ink-obsidian);">
+              Gold Carats Explained in Simple Words
+            </h2>
+          </div>
+          <span style="font-size:0.82rem; color:var(--ink-muted);">Think of 24 parts total — each carat is 1/24th (4.167%) gold.</span>
+        </div>
+
+        <p style="font-size:0.92rem; color:var(--ink-charcoal); margin:0 0 1.25rem;">
+          Pure gold is naturally soft. Jewellers blend tiny amounts of strengthening metals (like copper or silver) so ornaments hold their shape and grip gemstones securely.
+        </p>
+
+        <div class="grid-2" style="gap:1.15rem; margin-bottom:1.25rem;">
+          <!-- 24ct Card -->
+          <div class="card-soft" style="padding:1.25rem; background:#FFFFFF;">
+            <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:0.5rem;">
+              <h3 class="font-serif-display" style="font-size:1.5rem; font-weight:600; margin:0; color:var(--ink-obsidian);">
+                24ct Gold (999 Purity • 99.9%)
+              </h3>
+              <span class="pill-badge">24 / 24 Parts</span>
+            </div>
+            <p style="font-size:0.85rem; color:var(--ink-charcoal); margin:0 0 0.75rem;">
+              <strong>What it means:</strong> Nearly 100% pure gold with a rich, deep yellow glow. Best for coins, bars, and pure bullion value — too soft for everyday prong-set daily jewellery.
+            </p>
+            <!-- 24-part illustration bar -->
+            <div style="display:grid; grid-template-columns:repeat(24, 1fr); gap:2px; margin-bottom:0.5rem;" aria-label="24 of 24 pure gold parts">
+              <span style="height:10px; border-radius:2px; background:#C59B76;"></span><span style="height:10px; border-radius:2px; background:#C59B76;"></span><span style="height:10px; border-radius:2px; background:#C59B76;"></span><span style="height:10px; border-radius:2px; background:#C59B76;"></span>
+              <span style="height:10px; border-radius:2px; background:#C59B76;"></span><span style="height:10px; border-radius:2px; background:#C59B76;"></span><span style="height:10px; border-radius:2px; background:#C59B76;"></span><span style="height:10px; border-radius:2px; background:#C59B76;"></span>
+              <span style="height:10px; border-radius:2px; background:#C59B76;"></span><span style="height:10px; border-radius:2px; background:#C59B76;"></span><span style="height:10px; border-radius:2px; background:#C59B76;"></span><span style="height:10px; border-radius:2px; background:#C59B76;"></span>
+              <span style="height:10px; border-radius:2px; background:#C59B76;"></span><span style="height:10px; border-radius:2px; background:#C59B76;"></span><span style="height:10px; border-radius:2px; background:#C59B76;"></span><span style="height:10px; border-radius:2px; background:#C59B76;"></span>
+              <span style="height:10px; border-radius:2px; background:#C59B76;"></span><span style="height:10px; border-radius:2px; background:#C59B76;"></span><span style="height:10px; border-radius:2px; background:#C59B76;"></span><span style="height:10px; border-radius:2px; background:#C59B76;"></span>
+              <span style="height:10px; border-radius:2px; background:#C59B76;"></span><span style="height:10px; border-radius:2px; background:#C59B76;"></span><span style="height:10px; border-radius:2px; background:#C59B76;"></span><span style="height:10px; border-radius:2px; background:#C59B76;"></span>
+            </div>
+            <div class="tabular-nums" style="font-size:0.78rem; color:var(--gold-deep); font-weight:600;">
+              Live 24ct Rate: <span id="guide-24k-rate">₹1,33,407</span> per 10g
+            </div>
+          </div>
+
+          <!-- 18ct BIS 750 Card -->
+          <div class="card-soft" style="padding:1.25rem; background:#FFFDFC; border-color:var(--gold-accent);">
+            <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:0.5rem;">
+              <h3 class="font-serif-display" style="font-size:1.5rem; font-weight:600; margin:0; color:var(--ink-obsidian);">
+                18ct Gold (BIS 750 • 75.0% Pure)
+              </h3>
+              <span class="pill-badge" style="background:var(--bg-sage); color:var(--ink-obsidian);">18 / 24 Parts</span>
+            </div>
+            <p style="font-size:0.85rem; color:var(--ink-charcoal); margin:0 0 0.75rem;">
+              <strong>What it means:</strong> 18 parts pure gold + 6 parts strengthening alloy. Strong, scratch-resistant, and ideal for chains, rings, earrings, and heirloom daily wear.
+            </p>
+            <!-- 18 gold + 6 alloy parts bar -->
+            <div style="display:grid; grid-template-columns:repeat(24, 1fr); gap:2px; margin-bottom:0.5rem;" aria-label="18 gold parts and 6 alloy parts">
+              <span style="height:10px; border-radius:2px; background:#C59B76;"></span><span style="height:10px; border-radius:2px; background:#C59B76;"></span><span style="height:10px; border-radius:2px; background:#C59B76;"></span><span style="height:10px; border-radius:2px; background:#C59B76;"></span>
+              <span style="height:10px; border-radius:2px; background:#C59B76;"></span><span style="height:10px; border-radius:2px; background:#C59B76;"></span><span style="height:10px; border-radius:2px; background:#C59B76;"></span><span style="height:10px; border-radius:2px; background:#C59B76;"></span>
+              <span style="height:10px; border-radius:2px; background:#C59B76;"></span><span style="height:10px; border-radius:2px; background:#C59B76;"></span><span style="height:10px; border-radius:2px; background:#C59B76;"></span><span style="height:10px; border-radius:2px; background:#C59B76;"></span>
+              <span style="height:10px; border-radius:2px; background:#C59B76;"></span><span style="height:10px; border-radius:2px; background:#C59B76;"></span><span style="height:10px; border-radius:2px; background:#C59B76;"></span><span style="height:10px; border-radius:2px; background:#C59B76;"></span>
+              <span style="height:10px; border-radius:2px; background:#C59B76;"></span><span style="height:10px; border-radius:2px; background:#C59B76;"></span>
+              <span style="height:10px; border-radius:2px; background:#C7D1C9;"></span><span style="height:10px; border-radius:2px; background:#C7D1C9;"></span><span style="height:10px; border-radius:2px; background:#C7D1C9;"></span><span style="height:10px; border-radius:2px; background:#C7D1C9;"></span>
+              <span style="height:10px; border-radius:2px; background:#C7D1C9;"></span><span style="height:10px; border-radius:2px; background:#C7D1C9;"></span>
+            </div>
+            <div class="tabular-nums" style="font-size:0.78rem; color:var(--gold-deep); font-weight:600;">
+              Live 18ct Rate: <span id="guide-18k-rate">₹1,00,054</span> per 10g • Smart Choice for Daily Jewellery
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2. CHOOSE YOUR PERFECT GOLD CHAIN -->
+      <div id="guide-chains" class="card" style="padding:1.5rem; margin-bottom:1.5rem;">
+        <span class="pill-badge" style="margin-bottom:0.35rem;">Section 02 • Chain Length, Width &amp; Links</span>
+        <h2 class="font-serif-display" style="font-size:1.95rem; font-weight:600; margin:0 0 1rem; color:var(--ink-obsidian);">
+          Choose Your Perfect Gold Chain
+        </h2>
+
+        <div class="grid-3" style="gap:1.25rem; align-items:start;">
+          <!-- 1. Consider Length -->
+          <div class="card-soft" style="padding:1.15rem; background:#FFFFFF;">
+            <div style="font-weight:700; font-size:0.95rem; color:var(--ink-obsidian); margin-bottom:0.4rem;">1. Consider Length</div>
+            <p style="font-size:0.82rem; color:var(--ink-charcoal); margin:0 0 0.75rem;">
+              Measure around the neck and add 2–4 inches for comfortable drape.
+            </p>
+            <svg viewBox="0 0 220 155" style="width:100%; max-width:220px; height:auto; display:block; margin:0 auto 0.6rem;">
+              <path d="M88 18 C88 34, 132 34, 132 18" fill="none" stroke="#9C6F5C" stroke-width="2"/>
+              <path d="M84 22 C84 52, 136 52, 136 22" fill="none" stroke="#C59B76" stroke-width="1.8"/>
+              <text x="144" y="42" font-size="9" fill="#4A423C">14" Collar</text>
+              <path d="M78 22 C76 74, 144 74, 142 22" fill="none" stroke="#C59B76" stroke-width="1.8"/>
+              <text x="148" y="66" font-size="9" fill="#4A423C">18" Princess</text>
+              <path d="M72 22 C68 98, 152 98, 148 22" fill="none" stroke="#C59B76" stroke-width="1.8"/>
+              <text x="154" y="92" font-size="9" fill="#4A423C">20"–24"</text>
+              <path d="M66 22 C60 128, 160 128, 154 22" fill="none" stroke="#9C6F5C" stroke-width="2"/>
+              <text x="162" y="122" font-size="9" fill="#4A423C">30" Long</text>
+            </svg>
+            <div style="font-size:0.78rem; color:var(--ink-muted);">14"–16" chokers • 18"–20" everyday &amp; pendants • 24"–30" layered/long.</div>
+          </div>
+
+          <!-- 2. Choose Width -->
+          <div class="card-soft" style="padding:1.15rem; background:#FFFFFF;">
+            <div style="font-weight:700; font-size:0.95rem; color:var(--ink-obsidian); margin-bottom:0.4rem;">2. Choose Width (mm)</div>
+            <p style="font-size:0.82rem; color:var(--ink-charcoal); margin:0 0 0.85rem;">
+              Width shapes how bold the chain looks and how much pendant weight it supports.
+            </p>
+            <div style="display:flex; flex-direction:column; gap:0.8rem;">
+              <div>
+                <div style="display:flex; justify-content:space-between; font-size:0.78rem; font-weight:600; margin-bottom:0.25rem;">
+                  <span>1–2mm (Dainty)</span>
+                  <span style="color:var(--ink-muted);">Small pendants</span>
+                </div>
+                <div style="height:4px; border-radius:9999px; background:#C59B76; width:45%;"></div>
+              </div>
+              <div>
+                <div style="display:flex; justify-content:space-between; font-size:0.78rem; font-weight:600; margin-bottom:0.25rem;">
+                  <span>3–5mm (Versatile)</span>
+                  <span style="color:var(--ink-muted);">Classic everyday</span>
+                </div>
+                <div style="height:8px; border-radius:9999px; background:linear-gradient(90deg, #C59B76, #9C6F5C); width:75%;"></div>
+              </div>
+              <div>
+                <div style="display:flex; justify-content:space-between; font-size:0.78rem; font-weight:600; margin-bottom:0.25rem;">
+                  <span>6mm+ (Bold)</span>
+                  <span style="color:var(--ink-muted);">Statement solo</span>
+                </div>
+                <div style="height:13px; border-radius:9999px; background:linear-gradient(90deg, #DFBE9B, #9C6F5C); width:100%;"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3. Select Chain Style -->
+          <div class="card-soft" style="padding:1.15rem; background:#FFFFFF;">
+            <div style="font-weight:700; font-size:0.95rem; color:var(--ink-obsidian); margin-bottom:0.4rem;">3. Open vs. Dense Links</div>
+            <p style="font-size:0.82rem; color:var(--ink-charcoal); margin:0 0 0.75rem;">
+              Link spacing determines flexibility, weight, and visual presence.
+            </p>
+            <div style="margin-bottom:0.75rem; padding:0.65rem; border-radius:0.75rem; background:var(--bg-cream);">
+              <div style="font-size:0.76rem; font-weight:700; color:var(--gold-deep); text-transform:uppercase;">Open Link (Lightweight)</div>
+              <div style="font-size:0.82rem; color:var(--ink-obsidian); margin-top:0.15rem;"><strong>Cable &amp; Paperclip:</strong> Airy, modern links ideal for delicate layering and pendants.</div>
+            </div>
+            <div style="padding:0.65rem; border-radius:0.75rem; background:var(--bg-cream);">
+              <div style="font-size:0.76rem; font-weight:700; color:var(--gold-deep); text-transform:uppercase;">Dense Link (Heavier)</div>
+              <div style="font-size:0.82rem; color:var(--ink-obsidian); margin-top:0.15rem;"><strong>Cuban, Franco &amp; Rope:</strong> Tightly interlocked links with substantial feel and strength.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3. SOLID VS. HOLLOW CONSTRUCTION & WEIGHT GUIDE -->
+      <div id="guide-solid-hollow" class="card" style="padding:1.5rem; margin-bottom:1.5rem;">
+        <span class="pill-badge" style="margin-bottom:0.35rem;">Section 03 • Construction &amp; Weight</span>
+        <h2 class="font-serif-display" style="font-size:1.95rem; font-weight:600; margin:0 0 1rem; color:var(--ink-obsidian);">
+          Solid vs. Hollow Link Construction
+        </h2>
+
+        <div class="grid-2" style="gap:1.25rem;">
+          <div class="card-soft" style="padding:1.15rem; background:#FFFFFF;">
+            <div style="display:flex; align-items:center; gap:1rem; margin-bottom:0.65rem;">
+              <svg viewBox="0 0 90 48" style="width:90px; height:48px; flex-shrink:0;">
+                <rect x="10" y="10" width="56" height="28" rx="14" fill="#C59B76"/>
+                <ellipse cx="66" cy="24" rx="8" ry="14" fill="#E3C39E" stroke="#9C6F5C" stroke-width="1.5"/>
+              </svg>
+              <div>
+                <h3 class="font-serif-display" style="font-size:1.4rem; font-weight:600; margin:0;">Solid Gold Links</h3>
+                <div style="font-size:0.8rem; color:var(--ink-muted);">High metal weight, maximum durability &amp; dent resistance</div>
+              </div>
+            </div>
+            <p style="font-size:0.84rem; color:var(--ink-charcoal); margin:0;">
+              Filled all the way through with gold. Best for frequent daily wear, active routines, and heavier pendants.
+            </p>
+          </div>
+
+          <div class="card-soft" style="padding:1.15rem; background:#FFFFFF;">
+            <div style="display:flex; align-items:center; gap:1rem; margin-bottom:0.65rem;">
+              <svg viewBox="0 0 90 48" style="width:90px; height:48px; flex-shrink:0;">
+                <rect x="10" y="10" width="56" height="28" rx="14" fill="#F5EFEA" stroke="#9C6F5C" stroke-width="2.5"/>
+                <ellipse cx="66" cy="24" rx="8" ry="14" fill="#FAF7F5" stroke="#9C6F5C" stroke-width="2"/>
+                <ellipse cx="66" cy="24" rx="4" ry="8" fill="#E9DFD8"/>
+              </svg>
+              <div>
+                <h3 class="font-serif-display" style="font-size:1.4rem; font-weight:600; margin:0;">Hollow Gold Links</h3>
+                <div style="font-size:0.8rem; color:var(--ink-muted);">Bold visual volume with lighter weight &amp; budget</div>
+              </div>
+            </div>
+            <p style="font-size:0.84rem; color:var(--ink-charcoal); margin:0;">
+              Crafted with an airy interior core to give a wider look at a lower gram weight. Handle gently and avoid crushing pressure.
+            </p>
+          </div>
+        </div>
+
+        <!-- Approximate 18" Chain Weight by Width -->
+        <div class="card-soft" style="padding:1rem 1.25rem; margin-top:1.15rem;">
+          <div style="font-size:0.78rem; font-weight:700; text-transform:uppercase; letter-spacing:0.06em; color:var(--gold-deep); margin-bottom:0.5rem;">
+            Typical Weight Guide (18" Chain Reference)
+          </div>
+          <div class="grid-3 tabular-nums" style="gap:0.75rem; font-size:0.84rem;">
+            <div><strong>1–2mm Width:</strong> ~2–4 grams (delicate)</div>
+            <div><strong>3–4mm Width:</strong> ~6–12 grams (balanced)</div>
+            <div><strong>5–6mm+ Width:</strong> ~15–25 grams (bold solo)</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4. SELECT YOUR PERFECT GOLD CHURI (BANGLE) SIZE -->
+      <div id="guide-churi-size" class="card" style="padding:1.5rem;">
+        <span class="pill-badge" style="margin-bottom:0.35rem;">Section 04 • Bangle &amp; Churi Sizing</span>
+        <h2 class="font-serif-display" style="font-size:1.95rem; font-weight:600; margin:0 0 1rem; color:var(--ink-obsidian);">
+          Select Your Perfect Gold Churi Size
+        </h2>
+
+        <div class="grid-2" style="gap:1rem; margin-bottom:1.25rem;">
+          <div class="card-soft" style="padding:1.1rem; background:#FFFFFF;">
+            <div style="font-weight:700; font-size:0.9rem; color:var(--gold-deep);">STEP 1 &amp; 2 • Hand &amp; Inner Diameter</div>
+            <p style="font-size:0.84rem; color:var(--ink-charcoal); margin:0.35rem 0 0;">
+              Tuck your thumb toward your palm so your hand is narrowest, then measure the widest <strong>inner diameter</strong> of a well-fitting bangle in millimeters or inches (or measure comfortably above the wrist bone).
+            </p>
+          </div>
+
+          <div class="card-soft" style="padding:1.1rem; background:#FFFFFF;">
+            <div style="font-weight:700; font-size:0.9rem; color:var(--gold-deep);">STEP 4 • Tight/Classic vs. Loose Fit</div>
+            <p style="font-size:0.84rem; color:var(--ink-charcoal); margin:0.35rem 0 0;">
+              Choose a <strong>Tight / Classic Fit</strong> for single everyday bangles that stay put, or size up slightly for a <strong>Loose / Relaxed Fit</strong> when stacking multiple churis.
+            </p>
+          </div>
+        </div>
+
+        <!-- Indian Bangle Size Table -->
+        <div style="overflow-x:auto; border:1px solid var(--border-soft); border-radius:1rem;">
+          <table style="width:100%; border-collapse:collapse; font-size:0.86rem; background:#FFFFFF;" class="tabular-nums">
+            <thead>
+              <tr style="background:var(--bg-cream); text-align:left; border-bottom:1px solid var(--border-soft);">
+                <th style="padding:0.75rem 1rem;">Bangle Size</th>
+                <th style="padding:0.75rem 1rem;">Diameter (Inches)</th>
+                <th style="padding:0.75rem 1rem;">Inner Diameter (mm)</th>
+                <th style="padding:0.75rem 1rem;">Fit &amp; Styling Note</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr style="border-bottom:1px solid var(--border-soft);">
+                <td style="padding:0.7rem 1rem; font-weight:700; color:var(--gold-deep);">2-2</td>
+                <td style="padding:0.7rem 1rem;">2.125" (2-2)</td>
+                <td style="padding:0.7rem 1rem;">54.0 mm</td>
+                <td style="padding:0.7rem 1rem; color:var(--ink-charcoal);">Slender / petite wrist</td>
+              </tr>
+              <tr style="border-bottom:1px solid var(--border-soft);">
+                <td style="padding:0.7rem 1rem; font-weight:700; color:var(--gold-deep);">2-4</td>
+                <td style="padding:0.7rem 1rem;">2.25" (2-4)</td>
+                <td style="padding:0.7rem 1rem;">57.2 mm</td>
+                <td style="padding:0.7rem 1rem; color:var(--ink-charcoal);">Small to medium wrist</td>
+              </tr>
+              <tr style="border-bottom:1px solid var(--border-soft);">
+                <td style="padding:0.7rem 1rem; font-weight:700; color:var(--gold-deep);">2-6</td>
+                <td style="padding:0.7rem 1rem;">2.375" (2-6)</td>
+                <td style="padding:0.7rem 1rem;">60.3 mm</td>
+                <td style="padding:0.7rem 1rem; color:var(--ink-charcoal);">Most common adult size</td>
+              </tr>
+              <tr>
+                <td style="padding:0.7rem 1rem; font-weight:700; color:var(--gold-deep);">2-8</td>
+                <td style="padding:0.7rem 1rem;">2.50" (2-8)</td>
+                <td style="padding:0.7rem 1rem;">63.5 mm</td>
+                <td style="padding:0.7rem 1rem; color:var(--ink-charcoal);">Relaxed / fuller wrist fit</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div style="margin-top:1.35rem; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:0.75rem;">
+          <button type="button" onclick="navigateBackToHome()" class="btn btn-outline">
+            ← Back to Home
+          </button>
+          <button type="button" onclick="requestWhatsAppConfirmation('general', { title: 'Gold Carat, Chain & Churi Sizing Assistance' })" class="btn btn-gold">
+            Ask Our Aligarh Specialist on WhatsApp
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- VIEW 3: FULL CATALOGUE VIEW                                           -->
+  <!-- ===================================================================== -->
+  <section id="view-catalogue" class="hidden" style="padding:2rem 0 3.25rem;">
+    <div class="container">
+      <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:0.75rem; margin-bottom:1.5rem;">
+        <button type="button" onclick="navigateBackToHome()" class="btn btn-outline">
+          ← Back to Home
+        </button>
+        <div class="tabular-nums" style="font-size:0.82rem; color:var(--ink-charcoal);">
+          Live Bullion Tick: <strong id="cat-live-clock">18:31:00</strong>
+        </div>
+      </div>
+
+      <div style="margin-bottom:1.5rem;">
+        <div class="pill-badge" style="margin-bottom:0.45rem;">Hallmarked Inventory</div>
+        <h1 class="font-serif-display" style="font-size:clamp(2.1rem, 4.5vw, 3rem); font-weight:600; margin:0 0 0.35rem; color:var(--ink-obsidian);">
+          Jewel Point Catalogue
+        </h1>
+        <p style="font-size:0.9rem; color:var(--ink-muted); margin:0;">
+          Filter by collection or purity (18ct BIS 750, 24ct, Silver). Click any piece for full price breakup or add to your Enquiry List.
+        </p>
+      </div>
+
+      <!-- Filter Controls -->
+      <div class="card" style="padding:1rem; margin-bottom:1.5rem;">
+        <div class="grid-3" style="gap:0.85rem;">
+          <div>
+            <label for="cat-search" style="display:block; font-size:0.75rem; font-weight:600; color:var(--ink-muted); margin-bottom:0.3rem;">Search Ornament or SKU</label>
+            <input id="cat-search" type="text" placeholder="e.g. Rajwada, Chain, Churi, Silver..." class="input-field" oninput="renderCatalogueGrid()" />
+          </div>
+
+          <div>
+            <label for="cat-collection" style="display:block; font-size:0.75rem; font-weight:600; color:var(--ink-muted); margin-bottom:0.3rem;">Collection</label>
+            <select id="cat-collection" class="select-field" onchange="renderCatalogueGrid()">
+              <option value="ALL">All Collections</option>
+              <option value="Bridal Heirloom">Bridal Heirloom</option>
+              <option value="Everyday Gold">Everyday Gold</option>
+              <option value="Silver &amp; Pooja">Silver &amp; Pooja</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="cat-purity" style="display:block; font-size:0.75rem; font-weight:600; color:var(--ink-muted); margin-bottom:0.3rem;">Metal Purity</label>
+            <select id="cat-purity" class="select-field" onchange="renderCatalogueGrid()">
+              <option value="ALL">All Purities (18ct, 24ct, Silver)</option>
+              <option value="18ct">18ct (BIS 750)</option>
+              <option value="24ct">24ct (999)</option>
+              <option value="Silver">Silver (AIB Retail 999)</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div id="catalogue-grid" class="grid-3"></div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- VIEW 4: STORE ADMIN CONSOLE (OTP-PROTECTED: +91 9837335610)           -->
+  <!-- ===================================================================== -->
+  <section id="view-admin" class="hidden" style="padding:2rem 0 3.25rem;">
+    <div class="container">
+      <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:0.75rem; margin-bottom:1.5rem;">
+        <button type="button" onclick="navigateBackToHome()" class="btn btn-outline">
+          ← Back to Home
+        </button>
+
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:0.75rem;">
+          <span class="tabular-nums" style="font-size:0.82rem; color:var(--ink-charcoal);">
+            Clock: <strong id="admin-live-clock">18:31:00</strong>
+          </span>
+          <button type="button" onclick="lockStoreAdmin()" class="btn btn-outline" style="padding:0.45rem 0.9rem; min-height:38px; font-size:0.78rem;">
+            Lock Admin
+          </button>
+        </div>
+      </div>
+
+      <div style="margin-bottom:1.5rem;">
+        <div class="pill-badge" style="background:var(--bg-sage); color:var(--ink-obsidian); margin-bottom:0.45rem;">Authenticated • +91 9837335610</div>
+        <h1 class="font-serif-display" style="font-size:clamp(2.1rem, 4.5vw, 3rem); font-weight:600; margin:0;">
+          Jewel Point Rate &amp; Inventory Desk
+        </h1>
+      </div>
+
+      <!-- Rate Override Controls -->
+      <div class="card" style="padding:1.35rem; margin-bottom:1.5rem;">
+        <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:0.75rem; margin-bottom:1rem;">
+          <h2 class="font-serif-display" style="font-size:1.65rem; font-weight:600; margin:0;">Bullion Base Rate Controls</h2>
+          <div style="display:flex; gap:0.5rem;">
+            <button type="button" onclick="saveAdminRateOverrides()" class="btn btn-primary" style="padding:0.5rem 1rem; min-height:38px; font-size:0.8rem;">Apply Overrides</button>
+            <button type="button" onclick="resetAdminRatesToDefault()" class="btn btn-outline" style="padding:0.5rem 1rem; min-height:38px; font-size:0.8rem;">Reset to Aligarh Spot</button>
+          </div>
+        </div>
+
+        <div class="grid-3" style="gap:0.9rem;">
+          <div>
+            <label for="admin-rate-24k" style="display:block; font-size:0.78rem; font-weight:600; margin-bottom:0.3rem;">24ct Base Rate (₹ per 10g)</label>
+            <input id="admin-rate-24k" type="number" class="input-field tabular-nums" />
+          </div>
+          <div>
+            <label for="admin-rate-18k" style="display:block; font-size:0.78rem; font-weight:600; margin-bottom:0.3rem;">18ct Base Rate (₹ per 10g)</label>
+            <input id="admin-rate-18k" type="number" class="input-field tabular-nums" />
+          </div>
+          <div>
+            <label for="admin-rate-silver" style="display:block; font-size:0.78rem; font-weight:600; margin-bottom:0.3rem;">Silver Rate (₹ per 1 kg • No Silent GST)</label>
+            <input id="admin-rate-silver" type="number" class="input-field tabular-nums" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Add / Edit Jewellery Piece Form -->
+      <div class="card" style="padding:1.35rem; margin-bottom:1.5rem;">
+        <h2 id="admin-form-title" class="font-serif-display" style="font-size:1.65rem; font-weight:600; margin:0 0 1rem;">
+          Add New Jewellery Piece
+        </h2>
+
+        <form id="admin-product-form" onsubmit="handleAdminProductSubmit(event)">
+          <input type="hidden" id="admin-edit-id" value="" />
+          <input type="hidden" id="admin-uploaded-photo" value="" />
+
+          <div class="grid-3" style="gap:0.85rem; margin-bottom:0.85rem;">
+            <div>
+              <label for="admin-prod-title" style="display:block; font-size:0.78rem; font-weight:600; margin-bottom:0.3rem;">Ornament Title *</label>
+              <input id="admin-prod-title" type="text" required placeholder="e.g. Kundan Choker Set" class="input-field" />
+            </div>
+
+            <div>
+              <label for="admin-prod-sku" style="display:block; font-size:0.78rem; font-weight:600; margin-bottom:0.3rem;">SKU Code *</label>
+              <input id="admin-prod-sku" type="text" required placeholder="e.g. JP-18K-209" class="input-field" />
+            </div>
+
+            <div>
+              <label for="admin-prod-collection" style="display:block; font-size:0.78rem; font-weight:600; margin-bottom:0.3rem;">Collection</label>
+              <select id="admin-prod-collection" class="select-field">
+                <option value="Bridal Heirloom">Bridal Heirloom</option>
+                <option value="Everyday Gold">Everyday Gold</option>
+                <option value="Silver &amp; Pooja">Silver &amp; Pooja</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid-3" style="gap:0.85rem; margin-bottom:0.85rem;">
+            <div>
+              <label for="admin-prod-purity" style="display:block; font-size:0.78rem; font-weight:600; margin-bottom:0.3rem;">Purity</label>
+              <select id="admin-prod-purity" class="select-field">
+                <option value="18ct">18ct (BIS 750)</option>
+                <option value="24ct">24ct (999)</option>
+                <option value="Silver">Silver (AIB Retail 999)</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="admin-prod-weight" style="display:block; font-size:0.78rem; font-weight:600; margin-bottom:0.3rem;">Net Weight (grams) *</label>
+              <input id="admin-prod-weight" type="number" step="0.01" min="0.01" required placeholder="12.50" class="input-field tabular-nums" />
+            </div>
+
+            <div>
+              <label for="admin-prod-stone" style="display:block; font-size:0.78rem; font-weight:600; margin-bottom:0.3rem;">Stone / Diamond Value (₹)</label>
+              <input id="admin-prod-stone" type="number" step="1" min="0" value="0" class="input-field tabular-nums" />
+            </div>
+          </div>
+
+          <!-- Device Photo Upload + Preview -->
+          <div class="card-soft" style="padding:1rem; margin-bottom:1rem;">
+            <label for="admin-photo-file" style="display:block; font-size:0.8rem; font-weight:700; color:var(--ink-obsidian); margin-bottom:0.35rem;">
+              Upload Photo from Device (Gallery / Camera)
+            </label>
+            <p style="font-size:0.76rem; color:var(--ink-muted); margin:0 0 0.6rem;">
+              Automatically resized and compressed for fast loading.
+            </p>
+            <div style="display:flex; flex-wrap:wrap; align-items:center; gap:0.85rem;">
+              <input id="admin-photo-file" type="file" accept="image/*" class="input-field" style="max-width:340px; padding:0.45rem;" onchange="handlePhotoUpload(this)" />
+              <div id="admin-photo-preview-wrap" class="hidden" style="display:flex; align-items:center; gap:0.65rem;">
+                <img id="admin-photo-preview" src="" alt="Uploaded preview" style="width:54px; height:54px; object-fit:cover; border-radius:0.6rem; border:1px solid var(--border-soft);" />
+                <button type="button" onclick="clearUploadedPhoto()" class="btn btn-outline" style="padding:0.35rem 0.7rem; min-height:34px; font-size:0.75rem;">
+                  Remove Photo
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div style="display:flex; flex-wrap:wrap; gap:0.65rem;">
+            <button type="submit" class="btn btn-gold">Save to Live Catalogue</button>
+            <button type="button" onclick="resetAdminProductForm()" class="btn btn-outline">Clear Form</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- Inventory Table -->
+      <div class="card" style="padding:1.25rem; overflow-x:auto;">
+        <h2 class="font-serif-display" style="font-size:1.55rem; font-weight:600; margin:0 0 0.85rem;">Catalogue Inventory</h2>
+        <table style="width:100%; border-collapse:collapse; font-size:0.84rem;" class="tabular-nums">
+          <thead>
+            <tr style="border-bottom:1px solid var(--border-soft); text-align:left; color:var(--ink-muted);">
+              <th style="padding:0.6rem;">Piece</th>
+              <th style="padding:0.6rem;">Purity</th>
+              <th style="padding:0.6rem;">Net Wt</th>
+              <th style="padding:0.6rem;">Est. Total</th>
+              <th style="padding:0.6rem; text-align:right;">Actions</th>
+            </tr>
+          </thead>
+          <tbody id="admin-inventory-tbody"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- VIEW 5: GRACEFUL FALLBACK / ROUTE RECOVERY VIEW                       -->
+  <!-- ===================================================================== -->
+  <section id="view-not-found" class="hidden" style="padding:3rem 0 4rem;">
+    <div class="container">
+      <div class="card" style="max-width:560px; margin:0 auto; padding:2rem; text-align:center; background:linear-gradient(145deg, #FFFFFF 0%, #F5EFEA 100%);">
+        <div class="pill-badge" style="margin:0 auto 0.65rem;">Jewel Point Navigation</div>
+        <h2 class="font-serif-display" style="font-size:2rem; font-weight:600; margin:0 0 0.5rem; color:var(--ink-obsidian);">
+          Page Section Not Found
+        </h2>
+        <p style="font-size:0.9rem; color:var(--ink-charcoal); margin:0 0 1.35rem;">
+          The requested section link is unavailable or has moved. Return to our live bullion desk or explore our BIS 750 hallmarked catalogue.
+        </p>
+        <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:0.65rem;">
+          <button type="button" onclick="navigateTo('home')" class="btn btn-primary">Return to Home</button>
+          <button type="button" onclick="navigateTo('catalogue')" class="btn btn-outline">Browse Catalogue</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- FOOTER                                                                -->
+  <!-- ===================================================================== -->
+  <footer style="background-color:var(--bg-ivory); border-top:1px solid var(--border-soft); padding:2rem 0 2.5rem; margin-top:1rem;">
+    <div class="container">
+      <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem; padding-bottom:1.25rem; border-bottom:1px solid var(--border-soft);">
+        <div>
+          <div class="font-serif-display" style="font-size:1.35rem; font-weight:600; letter-spacing:0.12em;">JEWEL POINT</div>
+          <div style="font-size:0.8rem; color:var(--ink-muted);">100ft Road, Gyan Sarover, Aligarh • Wed–Mon 11:00 AM – 8:30 PM (Closed Tue)</div>
+        </div>
+
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:0.6rem;">
+          <button type="button" onclick="navigateTo('know-what-you-buy')" class="btn btn-outline" style="padding:0.45rem 0.9rem; min-height:38px; font-size:0.78rem;">Know What You Buy</button>
+          <button type="button" onclick="navigateTo('catalogue')" class="btn btn-outline" style="padding:0.45rem 0.9rem; min-height:38px; font-size:0.78rem;">Catalogue</button>
+          <button type="button" onclick="openAdminOtpModal()" class="btn btn-outline" style="padding:0.45rem 0.9rem; min-height:38px; font-size:0.78rem;">Store Admin</button>
+        </div>
+      </div>
+
+      <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:0.75rem; padding-top:1rem; font-size:0.78rem; color:var(--ink-muted);">
+        <span>© <span id="footer-year">2026</span> Jewel Point Aligarh. All rights reserved.</span>
+        <span>BIS 750 Hallmarked • Live Rates for Reference</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- MODALS                                                                -->
+  <!-- ===================================================================== -->
+
+  <!-- 1. PRODUCT DETAIL & PRICE BREAKUP MODAL -->
+  <div id="product-modal" class="modal-backdrop hidden" onclick="if(event.target===this) closeProductModal()">
+    <div class="card" style="width:100%; max-width:540px; padding:1.5rem; position:relative;">
+      <div style="display:flex; align-items:flex-start; justify-content:space-between; gap:1rem; margin-bottom:1rem;">
+        <div>
+          <div id="pm-badge" class="pill-badge" style="margin-bottom:0.35rem;">18ct BIS 750</div>
+          <h3 id="pm-title" class="font-serif-display" style="font-size:1.75rem; font-weight:600; margin:0;"></h3>
+          <div id="pm-sku" style="font-size:0.78rem; color:var(--ink-muted);"></div>
+        </div>
+        <button type="button" onclick="closeProductModal()" class="btn btn-outline" style="padding:0.35rem 0.65rem; min-height:36px;">✕</button>
+      </div>
+
+      <div id="pm-visual-wrap" style="margin-bottom:1rem; border-radius:0.9rem; overflow:hidden; border:1px solid var(--border-soft); background:var(--bg-cream); padding:0.75rem; text-align:center;"></div>
+
+      <div id="pm-breakup" class="card-soft tabular-nums" style="padding:1rem; font-size:0.84rem; margin-bottom:1.15rem;"></div>
+
+      <div style="display:flex; flex-wrap:wrap; gap:0.65rem;">
+        <button type="button" id="pm-add-cart-btn" class="btn btn-primary" style="flex:1;">Add to Enquiry List</button>
+        <button type="button" id="pm-wa-btn" class="btn btn-sage" style="flex:1;">Confirm on WhatsApp</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. ENQUIRY CART MODAL -->
+  <div id="cart-modal" class="modal-backdrop hidden" onclick="if(event.target===this) closeCartModal()">
+    <div class="card" style="width:100%; max-width:520px; padding:1.5rem;">
+      <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:1rem;">
+        <h3 class="font-serif-display" style="font-size:1.7rem; font-weight:600; margin:0;">Your Enquiry List</h3>
+        <button type="button" onclick="closeCartModal()" class="btn btn-outline" style="padding:0.35rem 0.65rem; min-height:36px;">✕</button>
+      </div>
+
+      <div id="cart-items-list" style="display:flex; flex-direction:column; gap:0.65rem; max-height:320px; overflow-y:auto; margin-bottom:1rem;"></div>
+
+      <div class="card-soft tabular-nums" style="padding:0.9rem 1rem; display:flex; align-items:center; justify-content:space-between; margin-bottom:1rem;">
+        <span style="font-size:0.84rem; font-weight:600;">Total Live Estimate:</span>
+        <span id="cart-total-amount" style="font-size:1.25rem; font-weight:700; color:var(--gold-deep);">₹0</span>
+      </div>
+
+      <div style="display:flex; flex-wrap:wrap; gap:0.65rem;">
+        <button type="button" onclick="sendCartOnWhatsApp()" class="btn btn-gold" style="flex:1;">Send Enquiry via WhatsApp</button>
+        <button type="button" onclick="clearCartItems()" class="btn btn-outline">Clear</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. APPOINTMENT BOOKING MODAL (TUESDAY CLOSED VALIDATION) -->
+  <div id="appointment-modal" class="modal-backdrop hidden" onclick="if(event.target===this) closeAppointmentModal()">
+    <div class="card" style="width:100%; max-width:460px; padding:1.5rem;">
+      <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:0.75rem;">
+        <h3 class="font-serif-display" style="font-size:1.7rem; font-weight:600; margin:0;">Book Private Viewing</h3>
+        <button type="button" onclick="closeAppointmentModal()" class="btn btn-outline" style="padding:0.35rem 0.65rem; min-height:36px;">✕</button>
+      </div>
+      <p style="font-size:0.82rem; color:var(--ink-muted); margin:0 0 1rem;">
+        100ft Road, Gyan Sarover, Aligarh • Open Wed–Mon (11:00 AM – 8:30 PM). Closed on Tuesdays.
+      </p>
+
+      <form id="appointment-form" onsubmit="submitAppointmentForm(event)">
+        <div style="margin-bottom:0.75rem;">
+          <label for="appt-name" style="display:block; font-size:0.78rem; font-weight:600; margin-bottom:0.25rem;">Your Name *</label>
+          <input id="appt-name" type="text" required placeholder="Full name" class="input-field" />
+        </div>
+        <div style="margin-bottom:0.75rem;">
+          <label for="appt-phone" style="display:block; font-size:0.78rem; font-weight:600; margin-bottom:0.25rem;">Phone / WhatsApp *</label>
+          <input id="appt-phone" type="tel" required placeholder="+91 90456 19410" class="input-field" />
+        </div>
+        <div class="grid-2" style="gap:0.75rem; margin-bottom:0.75rem;">
+          <div style="min-width:0; width:100%;">
+            <label for="appt-date" style="display:block; font-size:0.78rem; font-weight:600; margin-bottom:0.25rem;">Preferred Date *</label>
+            <input id="appt-date" type="date" required class="input-field" onchange="validateAppointmentDate()" />
+          </div>
+          <div style="min-width:0; width:100%;">
+            <label for="appt-slot" style="display:block; font-size:0.78rem; font-weight:600; margin-bottom:0.25rem;">Time Slot</label>
+            <select id="appt-slot" class="select-field">
+              <option value="11:30 AM – 1:30 PM">11:30 AM – 1:30 PM</option>
+              <option value="2:30 PM – 5:00 PM">2:30 PM – 5:00 PM</option>
+              <option value="5:30 PM – 8:00 PM">5:30 PM – 8:00 PM</option>
+            </select>
+          </div>
+        </div>
+        <div id="appt-error" style="font-size:0.78rem; color:var(--crimson); font-weight:600; margin-bottom:0.75rem;"></div>
+        <button type="submit" class="btn btn-primary" style="width:100%;">Confirm Appointment via WhatsApp</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- 4. WHATSAPP CONFIRMATION MODAL -->
+  <div id="wa-confirm-modal" class="modal-backdrop hidden" onclick="if(event.target===this) closeWaConfirmModal()">
+    <div class="card" style="width:100%; max-width:460px; padding:1.5rem;">
+      <div style="margin-bottom:0.75rem;">
+        <h3 class="font-serif-display" style="font-size:1.65rem; font-weight:600; margin:0;">Confirm WhatsApp Message</h3>
+      </div>
+      <p style="font-size:0.84rem; color:var(--ink-charcoal); margin:0 0 0.65rem;">
+        Send directly to <strong>Jewel Point (+91 90456 19410)</strong>:
+      </p>
+      <div id="wa-preview-text" class="card-soft" style="padding:0.85rem; font-size:0.82rem; white-space:pre-line; color:var(--ink-obsidian); margin-bottom:1.1rem;"></div>
+      <div style="display:flex; gap:0.65rem;">
+        <button type="button" id="wa-proceed-btn" class="btn btn-gold" style="flex:1;">Open WhatsApp</button>
+        <button type="button" id="wa-cancel-btn" onclick="closeWaConfirmModal()" class="btn btn-outline">Cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 5. STORE ADMIN OTP LOGIN MODAL (REGISTERED MOBILE: 9837335610) -->
+  <div id="otp-modal" class="modal-backdrop hidden" onclick="if(event.target===this) closeAdminOtpModal()">
+    <div class="card" style="width:100%; max-width:410px; padding:1.5rem; text-align:center;">
+      <div style="display:flex; justify-content:flex-end;">
+        <button type="button" onclick="closeAdminOtpModal()" class="btn btn-outline" style="padding:0.3rem 0.6rem; min-height:34px;">✕</button>
+      </div>
+      <div class="pill-badge" style="margin:0 auto 0.5rem;">Store Admin OTP Access</div>
+      <h3 class="font-serif-display" style="font-size:1.75rem; font-weight:600; margin:0 0 0.35rem;">Admin Verification</h3>
+
+      <!-- STEP 1: MOBILE NUMBER ENTRY -->
+      <div id="otp-step-phone">
+        <p style="font-size:0.82rem; color:var(--ink-muted); margin:0 0 1rem;">
+          Enter registered admin mobile number to receive a 6-digit one-time password.
+        </p>
+
+        <form onsubmit="handleSendAdminOtp(event)" style="text-align:left;">
+          <label for="admin-otp-phone" style="display:block; font-size:0.78rem; font-weight:600; color:var(--ink-charcoal); margin-bottom:0.35rem;">
+            Registered Mobile Number
+          </label>
+          <div style="display:flex; align-items:center; gap:0.5rem; margin-bottom:0.45rem;">
+            <span class="tabular-nums" style="padding:0.65rem 0.85rem; border-radius:0.75rem; border:1px solid var(--border-soft); background:var(--bg-cream); font-weight:700; font-size:0.9rem; color:var(--ink-obsidian); min-height:42px; display:inline-flex; align-items:center;">
+              +91
+            </span>
+            <input
+              id="admin-otp-phone"
+              type="tel"
+              inputmode="numeric"
+              maxlength="15"
+              value=""
+              placeholder="0000000000"
+              class="input-field tabular-nums"
+              style="font-weight:600; letter-spacing:0.04em;"
+              oninput="clearOtpPhoneError()"
+              required
+            />
+          </div>
+
+          <div id="otp-phone-error" style="min-height:1.25rem; font-size:0.78rem; font-weight:600; color:var(--crimson); margin-bottom:0.65rem;"></div>
+
+          <button type="submit" class="btn btn-gold" style="width:100%;">
+            Send OTP
+          </button>
+        </form>
+      </div>
+
+      <!-- STEP 2: 6-DIGIT OTP VERIFICATION -->
+      <div id="otp-step-verify" class="hidden">
+        <p style="font-size:0.82rem; color:var(--ink-charcoal); margin:0 0 0.85rem;">
+          6-digit OTP sent to <strong class="tabular-nums" style="color:var(--ink-obsidian);">+91 9837335610</strong>
+        </p>
+
+        <!-- Simulated SMS Preview Box -->
+        <div class="card-soft" style="padding:0.7rem 0.85rem; margin-bottom:1rem; text-align:left; background:var(--bg-cream); border-color:var(--gold-accent);">
+          <div style="display:flex; align-items:center; justify-content:space-between; gap:0.5rem; margin-bottom:0.2rem;">
+            <span style="font-size:0.68rem; font-weight:700; letter-spacing:0.07em; text-transform:uppercase; color:var(--gold-deep);">
+              SMS Alert • +91 9837335610
+            </span>
+            <button type="button" onclick="autoFillDemoOtp()" style="background:none; border:none; padding:0; cursor:pointer; font-size:0.74rem; font-weight:700; color:var(--emerald); text-decoration:underline;">
+              Auto-fill OTP
+            </button>
+          </div>
+          <div style="font-size:0.8rem; color:var(--ink-obsidian);">
+            Your Jewel Point Store Admin OTP is <strong id="simulated-sms-otp" class="tabular-nums" style="letter-spacing:0.12em; color:var(--gold-deep); font-size:0.95rem;">------</strong>. Valid for 5 mins.
+          </div>
+        </div>
+
+        <form onsubmit="handleVerifyAdminOtp(event)">
+          <div id="otp-boxes-wrap" style="display:flex; justify-content:center; gap:0.42rem; margin-bottom:0.75rem;">
+            <input type="text" inputmode="numeric" maxlength="1" class="otp-digit-input tabular-nums" data-otp-idx="0" aria-label="OTP Digit 1" />
+            <input type="text" inputmode="numeric" maxlength="1" class="otp-digit-input tabular-nums" data-otp-idx="1" aria-label="OTP Digit 2" />
+            <input type="text" inputmode="numeric" maxlength="1" class="otp-digit-input tabular-nums" data-otp-idx="2" aria-label="OTP Digit 3" />
+            <input type="text" inputmode="numeric" maxlength="1" class="otp-digit-input tabular-nums" data-otp-idx="3" aria-label="OTP Digit 4" />
+            <input type="text" inputmode="numeric" maxlength="1" class="otp-digit-input tabular-nums" data-otp-idx="4" aria-label="OTP Digit 5" />
+            <input type="text" inputmode="numeric" maxlength="1" class="otp-digit-input tabular-nums" data-otp-idx="5" aria-label="OTP Digit 6" />
+          </div>
+
+          <div id="otp-verify-error" style="min-height:1.25rem; font-size:0.78rem; font-weight:600; color:var(--crimson); margin-bottom:0.75rem;"></div>
+
+          <button type="submit" class="btn btn-primary" style="width:100%; margin-bottom:0.75rem;">
+            Verify &amp; Unlock Admin
+          </button>
+        </form>
+
+        <div style="display:flex; align-items:center; justify-content:space-between; gap:0.5rem; font-size:0.78rem; padding-top:0.5rem; border-top:1px solid var(--border-soft);">
+          <button type="button" onclick="backToOtpPhoneStep()" style="background:none; border:none; padding:0; cursor:pointer; color:var(--ink-charcoal); font-weight:600;">
+            ← Change Number
+          </button>
+          <button type="button" id="otp-resend-btn" onclick="resendAdminOtp()" disabled style="background:none; border:none; padding:0; cursor:pointer; color:var(--gold-deep); font-weight:700;" class="tabular-nums">
+            Resend OTP in 30s
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST CONTAINER -->
+  <div id="toast-container" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      // -----------------------------------------------------------------------
+      // SAFE DOM & FORMATTING HELPERS
+      // -----------------------------------------------------------------------
+      function $(id) {
+        return document.getElementById(id);
+      }
+
+      function setText(id, val) {
+        var el = $(id);
+        if (el) el.textContent = String(val);
+      }
+
+      function formatINR(num) {
+        var n = Math.round(Number(num) || 0);
+        return '₹' + n.toLocaleString('en-IN');
+      }
+
+      function formatRateDecimal(num) {
+        var n = Number(num) || 0;
+        return '₹' + n.toLocaleString('en-IN', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+      }
+
+      function showToast(msg) {
+        var box = $('toast-container');
+        if (!box) return;
+        var item = document.createElement('div');
+        item.className = 'toast-item';
+        item.textContent = msg;
+        box.appendChild(item);
+        setTimeout(function () {
+          if (item && item.parentNode) {
+            item.parentNode.removeChild(item);
+          }
+        }, 3600);
+      }
+
+      // -----------------------------------------------------------------------
+      // BULLION RATES & STATE (1 DEC 2026 ALIGARH ANCHORS)
+      // -----------------------------------------------------------------------
+      // 24ct: base 129521/10g * 1.03 (silent 3% GST) = 133407/10g
+      // 18ct: base 97140/10g * 1.03 (silent 3% GST) = 100054/10g
+      // Silver: AIB Retail 999 = 157809/kg (NO silent GST on board rate)
+      var DEFAULT_RATES = {
+        gold24Per10g: 133407,
+        gold18Per10g: 100054,
+        silverPerKg: 157809
+      };
+
+      var COLLECTIONS = [
+        {
+          id: 'bridal',
+          name: 'Bridal Heirloom',
+          purity: '18ct BIS 750',
+          desc: 'Intricate hand-finished necklaces, chokers, and wedding ensembles crafted for enduring grace.'
+        },
+        {
+          id: 'everyday',
+          name: 'Everyday Gold',
+          purity: '18ct & 24ct',
+          desc: 'Lightweight chains, bangles (churis), and daily-wear staples designed for effortless comfort.'
+        },
+        {
+          id: 'silver',
+          name: 'Silver & Pooja',
+          purity: 'AIB Retail 999',
+          desc: 'Pure hallmarked silver ornaments, payal, and sacred vessels with 0% making charges + 3% GST.'
+        }
+      ];
+
+      var DEFAULT_PRODUCTS = [
+        {
+          id: 'jp-101',
+          title: 'Rajwada Filigree Bridal Haar',
+          sku: 'JP-18K-101',
+          collection: 'Bridal Heirloom',
+          purity: '18ct',
+          weight: 28.4,
+          stoneValue: 18500,
+          photo: ''
+        },
+        {
+          id: 'jp-102',
+          title: 'Aligarh Heritage Solid Chain',
+          sku: 'JP-18K-102',
+          collection: 'Everyday Gold',
+          purity: '18ct',
+          weight: 12.0,
+          stoneValue: 0,
+          photo: ''
+        },
+        {
+          id: 'jp-103',
+          title: 'Lakshmi 999 Pure Gold Coin',
+          sku: 'JP-24K-103',
+          collection: 'Everyday Gold',
+          purity: '24ct',
+          weight: 5.0,
+          stoneValue: 0,
+          photo: ''
+        },
+        {
+          id: 'jp-104',
+          title: 'AIB 999 Pure Silver Payal Pair',
+          sku: 'JP-SLV-104',
+          collection: 'Silver & Pooja',
+          purity: 'Silver',
+          weight: 65.0,
+          stoneValue: 0,
+          photo: ''
+        },
+        {
+          id: 'jp-105',
+          title: 'Gyan Sarover Classic Gold Churi Pair',
+          sku: 'JP-18K-105',
+          collection: 'Everyday Gold',
+          purity: '18ct',
+          weight: 18.5,
+          stoneValue: 0,
+          photo: ''
+        },
+        {
+          id: 'jp-106',
+          title: 'Temple Kalash Silver Pooja Set',
+          sku: 'JP-SLV-106',
+          collection: 'Silver & Pooja',
+          purity: 'Silver',
+          weight: 120.0,
+          stoneValue: 0,
+          photo: ''
+        }
+      ];
+
+      var state = {
+        view: 'home',
+        baseRates: {
+          gold24Per10g: DEFAULT_RATES.gold24Per10g,
+          gold18Per10g: DEFAULT_RATES.gold18Per10g,
+          silverPerKg: DEFAULT_RATES.silverPerKg
+        },
+        liveRates: {
+          gold24Per10g: DEFAULT_RATES.gold24Per10g,
+          gold18Per10g: DEFAULT_RATES.gold18Per10g,
+          silverPerKg: DEFAULT_RATES.silverPerKg
+        },
+        directions: {
+          gold24: '▲',
+          gold18: '▼',
+          silver: '▲'
+        },
+        products: DEFAULT_PRODUCTS.slice(),
+        cart: [],
+        pendingDeleteId: null,
+        adminUnlocked: false,
+        activeProductModalId: null,
+        pendingWaUrl: ''
+      };
+
+      function loadSavedState() {
+        try {
+          var rawRates = localStorage.getItem('jp_base_rates_v1');
+          if (rawRates) {
+            var parsedRates = JSON.parse(rawRates);
+            if (parsedRates.gold24Per10g > 0) state.baseRates.gold24Per10g = Number(parsedRates.gold24Per10g);
+            if (parsedRates.gold18Per10g > 0) state.baseRates.gold18Per10g = Number(parsedRates.gold18Per10g);
+            if (parsedRates.silverPerKg > 0) state.baseRates.silverPerKg = Number(parsedRates.silverPerKg);
+          }
+          state.liveRates.gold24Per10g = state.baseRates.gold24Per10g;
+          state.liveRates.gold18Per10g = state.baseRates.gold18Per10g;
+          state.liveRates.silverPerKg = state.baseRates.silverPerKg;
+
+          var rawProds = localStorage.getItem('jp_products_v1');
+          if (rawProds) {
+            var parsedProds = JSON.parse(rawProds);
+            if (Array.isArray(parsedProds) && parsedProds.length > 0) {
+              state.products = parsedProds;
+            }
+          }
+
+          var rawCart = localStorage.getItem('jp_cart_v1');
+          if (rawCart) {
+            var parsedCart = JSON.parse(rawCart);
+            if (Array.isArray(parsedCart)) {
+              state.cart = parsedCart;
+            }
+          }
+        } catch (err) {
+          // Safe fallback to in-memory defaults
+        }
+      }
+
+      function persistProducts() {
+        try {
+          localStorage.setItem('jp_products_v1', JSON.stringify(state.products));
+          return true;
+        } catch (err) {
+          try {
+            var lightweight = [];
+            for (var i = 0; i < state.products.length; i++) {
+              var item = state.products[i];
+              lightweight.push({
+                id: item.id,
+                title: item.title,
+                sku: item.sku,
+                collection: item.collection,
+                purity: item.purity,
+                weight: item.weight,
+                stoneValue: item.stoneValue,
+                photo: ''
+              });
+            }
+            localStorage.setItem('jp_products_v1', JSON.stringify(lightweight));
+            showToast('Storage full: saved article without large photo');
+            return true;
+          } catch (err2) {
+            showToast('Updated in session (browser storage full)');
+            return false;
+          }
+        }
+      }
+
+      function persistCart() {
+        try {
+          localStorage.setItem('jp_cart_v1', JSON.stringify(state.cart));
+        } catch (err) {
+          // Ignore storage errors
+        }
+      }
+
+      function persistBaseRates() {
+        try {
+          localStorage.setItem('jp_base_rates_v1', JSON.stringify(state.baseRates));
+        } catch (err) {
+          // Ignore storage errors
+        }
+      }
+
+      // -----------------------------------------------------------------------
+      // PRICING & CALCULATION RULES
+      // - 18ct: live displayed 18ct rate + 8.5% making + 3% GST (+ stone if any)
+      // - 24ct: live displayed 24ct rate + flat ₹200 charge + 3% GST (+ stone if any)
+      // - Silver: live displayed Silver rate (AIB Retail 999) + 0% making + 3% GST (+ stone if any)
+      // -----------------------------------------------------------------------
+      function getLivePerGramRate(purity) {
+        if (purity === '24ct') {
+          return Number(state.liveRates.gold24Per10g) / 10;
+        }
+        if (purity === 'Silver') {
+          return Number(state.liveRates.silverPerKg) / 1000;
+        }
+        return Number(state.liveRates.gold18Per10g) / 10;
+      }
+
+      function computeBreakdown(purity, weightGrams, stoneValue) {
+        var wt = Math.max(0, Number(weightGrams) || 0);
+        var stone = Math.max(0, Number(stoneValue) || 0);
+        var perGram = getLivePerGramRate(purity);
+        var metalValue = wt * perGram;
+
+        var extraCharge = 0;
+        var extraLabel = '+8.5% Making';
+
+        if (purity === '24ct') {
+          extraCharge = wt > 0 ? 200 : 0;
+          extraLabel = '+₹200 Charge';
+        } else if (purity === 'Silver') {
+          extraCharge = 0;
+          extraLabel = '+0% Making';
+        } else {
+          extraCharge = metalValue * 0.085;
+          extraLabel = '+8.5% Making';
+        }
+
+        var subtotal = metalValue + extraCharge + stone;
+        var gst = subtotal * 0.03;
+        var total = subtotal + gst;
+
+        return {
+          perGram: perGram,
+          metalValue: metalValue,
+          extraCharge: extraCharge,
+          extraLabel: extraLabel,
+          stone: stone,
+          gst: gst,
+          total: total
+        };
+      }
+
+      function calculateQuickEstimate() {
+        var catEl = $('est-category');
+        var wtEl = $('est-weight');
+        var purity = catEl ? catEl.value : '18ct';
+        var weight = wtEl ? Number(wtEl.value) : 0;
+
+        var b = computeBreakdown(purity, weight, 0);
+
+        var summaryLabel = 'Estimated Value (8.5% Making + 3% GST):';
+        if (purity === '24ct') {
+          summaryLabel = 'Estimated Value (+₹200 Charge + 3% GST):';
+        } else if (purity === 'Silver') {
+          summaryLabel = 'Estimated Value (0% Making + 3% GST):';
+        }
+
+        setText('est-summary-label', summaryLabel);
+        setText('est-total', formatINR(b.total));
+
+        var rateStr = purity === 'Silver' ? formatRateDecimal(b.perGram) : formatINR(b.perGram);
+        setText(
+          'est-breakdown',
+          'Rate: ' + rateStr + '/g • Metal: ' + formatINR(b.metalValue) + ' • ' + b.extraLabel + ': ' + formatINR(b.extraCharge) + ' • +3% GST: ' + formatINR(b.gst)
+        );
+      }
+
+      // -----------------------------------------------------------------------
+      // LIGHTWEIGHT 1-SECOND CLOCK & LIVE RATE TEXT TICK (ZERO DOM REBUILD)
+      // -----------------------------------------------------------------------
+      function formatClockNow() {
+        var now = new Date();
+        var hh = String(now.getHours()).padStart(2, '0');
+        var mm = String(now.getMinutes()).padStart(2, '0');
+        var ss = String(now.getSeconds()).padStart(2, '0');
+        return hh + ':' + mm + ':' + ss;
+      }
+
+      function applyRateTextToDom() {
+        var r24 = Math.round(state.liveRates.gold24Per10g);
+        var r18 = Math.round(state.liveRates.gold18Per10g);
+        var rSlv = Math.round(state.liveRates.silverPerKg);
+
+        var g24Formatted = formatINR(r24);
+        var g18Formatted = formatINR(r18);
+        var slvFormatted = formatINR(rSlv);
+
+        setText('ticker-24k', g24Formatted);
+        setText('ticker-18k', g18Formatted);
+        setText('ticker-silver', slvFormatted);
+
+        setText('card-24k', g24Formatted);
+        setText('card-18k', g18Formatted);
+        setText('card-silver', slvFormatted);
+
+        setText('card-24k-per-gram', formatINR(r24 / 10));
+        setText('card-18k-per-gram', formatINR(r18 / 10));
+        setText('card-silver-per-gram', formatRateDecimal(rSlv / 1000));
+
+        setText('guide-24k-rate', g24Formatted);
+        setText('guide-18k-rate', g18Formatted);
+
+        setText('ticker-24k-dir', state.directions.gold24);
+        setText('ticker-18k-dir', state.directions.gold18);
+        setText('ticker-silver-dir', state.directions.silver);
+
+        setText('card-24k-dir', state.directions.gold24 + ' Live');
+        setText('card-18k-dir', state.directions.gold18 + ' Live');
+        setText('card-silver-dir', state.directions.silver + ' Live');
+
+        var priceEls = document.querySelectorAll('[data-live-price-id]');
+        for (var i = 0; i < priceEls.length; i++) {
+          var el = priceEls[i];
+          var pid = el.getAttribute('data-live-price-id');
+          var prod = findProductById(pid);
+          if (prod) {
+            var bd = computeBreakdown(prod.purity, prod.weight, prod.stoneValue);
+            el.textContent = formatINR(bd.total);
+          }
+        }
+
+        calculateQuickEstimate();
+      }
+
+      function tickSecond() {
+        var clockStr = formatClockNow();
+        setText('live-clock', clockStr);
+        setText('card-live-clock', clockStr);
+        setText('cat-live-clock', clockStr);
+        setText('admin-live-clock', clockStr);
+
+        var prev24 = state.liveRates.gold24Per10g;
+        var prev18 = state.liveRates.gold18Per10g;
+        var prevSlv = state.liveRates.silverPerKg;
+
+        var delta24 = Math.round((Math.random() - 0.48) * 18);
+        var delta18 = Math.round((Math.random() - 0.48) * 14);
+        var deltaSlv = Math.round((Math.random() - 0.48) * 35);
+
+        state.liveRates.gold24Per10g = Math.max(state.baseRates.gold24Per10g - 180, Math.min(state.baseRates.gold24Per10g + 180, state.liveRates.gold24Per10g + delta24));
+        state.liveRates.gold18Per10g = Math.max(state.baseRates.gold18Per10g - 140, Math.min(state.baseRates.gold18Per10g + 140, state.liveRates.gold18Per10g + delta18));
+        state.liveRates.silverPerKg = Math.max(state.baseRates.silverPerKg - 300, Math.min(state.baseRates.silverPerKg + 300, state.liveRates.silverPerKg + deltaSlv));
+
+        state.directions.gold24 = state.liveRates.gold24Per10g >= prev24 ? '▲' : '▼';
+        state.directions.gold18 = state.liveRates.gold18Per10g >= prev18 ? '▲' : '▼';
+        state.directions.silver = state.liveRates.silverPerKg >= prevSlv ? '▲' : '▼';
+
+        applyRateTextToDom();
+      }
+
+      // -----------------------------------------------------------------------
+      // NAVIGATION & BROWSER HISTORY
+      // -----------------------------------------------------------------------
+      var VALID_VIEWS = ['home', 'know-what-you-buy', 'catalogue', 'admin', 'not-found'];
+
+      function resolveInitialRouteFromLocation() {
+        try {
+          var rawHash = String(window.location.hash || '').replace(/^#/, '').trim();
+          var rawPath = String(window.location.pathname || '').toLowerCase();
+
+          // Support direct /404 or error-page rewrites gracefully without blanking
+          if (rawPath.indexOf('404') !== -1 || rawHash === '404' || rawHash === 'error') {
+            return { view: 'not-found', anchor: null };
+          }
+
+          if (!rawHash) {
+            return { view: 'home', anchor: null };
+          }
+
+          if (rawHash.indexOf('view-') === 0) {
+            var candidateView = rawHash.slice(5);
+            if (VALID_VIEWS.indexOf(candidateView) !== -1) {
+              return { view: candidateView, anchor: null };
+            }
+            return { view: 'not-found', anchor: null };
+          }
+
+          if (VALID_VIEWS.indexOf(rawHash) !== -1) {
+            return { view: rawHash, anchor: null };
+          }
+
+          // Home page section anchors (collections, rates, visit-us, know-what-you-buy-home)
+          if ($(rawHash)) {
+            if (rawHash.indexOf('guide-') === 0) {
+              return { view: 'know-what-you-buy', anchor: rawHash };
+            }
+            return { view: 'home', anchor: rawHash };
+          }
+
+          return { view: 'not-found', anchor: null };
+        } catch (err) {
+          return { view: 'home', anchor: null };
+        }
+      }
+
+      function navigateTo(viewName, scrollTargetId, pushHistory) {
+        var targetView = viewName || 'home';
+
+        if (VALID_VIEWS.indexOf(targetView) === -1) {
+          targetView = 'not-found';
+        }
+
+        if (targetView === 'admin' && !state.adminUnlocked) {
+          openAdminOtpModal();
+          return;
+        }
+
+        state.view = targetView;
+
+        var views = {
+          'home': $('view-home'),
+          'know-what-you-buy': $('view-know-what-you-buy'),
+          'catalogue': $('view-catalogue'),
+          'admin': $('view-admin'),
+          'not-found': $('view-not-found')
+        };
+
+        for (var key in views) {
+          if (views[key]) {
+            if (key === state.view) {
+              views[key].classList.remove('hidden');
+            } else {
+              views[key].classList.add('hidden');
+            }
+          }
+        }
+
+        if (state.view === 'catalogue') {
+          renderCatalogueGrid();
+        } else if (state.view === 'admin') {
+          populateAdminInputs();
+          renderAdminInventory();
+        }
+
+        if (pushHistory !== false) {
+          try {
+            if (window.history && typeof window.history.pushState === 'function') {
+              var nextHash = state.view === 'home' && !scrollTargetId ? '' : ('#view-' + state.view);
+              if (nextHash) {
+                window.history.pushState({ view: state.view }, '', nextHash);
+              } else if (window.location.hash) {
+                window.history.pushState({ view: 'home' }, '', window.location.pathname + window.location.search);
+              }
+            }
+          } catch (err) {
+            // Safe fallback for sandboxed iframes, srcdoc, or file:// origins
+          }
+        }
+
+        if (scrollTargetId) {
+          var target = $(scrollTargetId);
+          if (target) {
+            try {
+              target.scrollIntoView({ behavior: 'smooth' });
+            } catch (errScroll) {
+              target.scrollIntoView();
+            }
+            return;
+          }
+        }
+
+        try {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        } catch (errTop) {
+          window.scrollTo(0, 0);
+        }
+      }
+
+      function navigateBackToHome() {
+        navigateTo('home', null, true);
+      }
+
+      function openGuideSection(sectionKey) {
+        navigateTo('know-what-you-buy');
+        var map = {
+          'carats': 'guide-carats',
+          'chains': 'guide-chains',
+          'solid-hollow': 'guide-solid-hollow',
+          'churi-size': 'guide-churi-size'
+        };
+        var id = map[sectionKey];
+        if (id) {
+          setTimeout(function () {
+            scrollToGuideBlock(id);
+          }, 40);
+        }
+      }
+
+      function scrollToGuideBlock(id) {
+        var el = $(id);
+        if (el) {
+          try {
+            el.scrollIntoView({ behavior: 'smooth' });
+          } catch (err) {
+            el.scrollIntoView();
+          }
+        }
+      }
+
+      window.addEventListener('popstate', function (event) {
+        if (event && event.state && event.state.view) {
+          var stView = event.state.view;
+          if (stView === 'admin' && !state.adminUnlocked) {
+            stView = 'home';
+          }
+          navigateTo(stView, null, false);
+          return;
+        }
+        var resolved = resolveInitialRouteFromLocation();
+        if (resolved.view === 'admin' && !state.adminUnlocked) {
+          resolved.view = 'home';
+        }
+        navigateTo(resolved.view, resolved.anchor, false);
+      });
+
+      window.addEventListener('hashchange', function () {
+        var resolved = resolveInitialRouteFromLocation();
+        if (resolved.view === 'admin' && !state.adminUnlocked) {
+          openAdminOtpModal();
+          return;
+        }
+        navigateTo(resolved.view, resolved.anchor, false);
+      });
+
+      // Global safety net so runtime/storage anomalies never leave the user on a broken state
+      window.addEventListener('error', function () {
+        var homeEl = $('view-home');
+        var anyVisible = false;
+        var ids = ['view-home', 'view-know-what-you-buy', 'view-catalogue', 'view-admin', 'view-not-found'];
+        for (var i = 0; i < ids.length; i++) {
+          var v = $(ids[i]);
+          if (v && !v.classList.contains('hidden')) {
+            anyVisible = true;
+            break;
+          }
+        }
+        if (!anyVisible && homeEl) {
+          homeEl.classList.remove('hidden');
+        }
+      });
+
+      // -----------------------------------------------------------------------
+      // DRAWER CONTROLS
+      // -----------------------------------------------------------------------
+      function openDrawer() {
+        var bd = $('drawer-backdrop');
+        var dr = $('mobile-drawer');
+        if (bd) bd.classList.remove('hidden');
+        if (dr) {
+          dr.classList.remove('closed');
+          dr.classList.add('open');
+        }
+      }
+
+      function closeDrawer() {
+        var bd = $('drawer-backdrop');
+        var dr = $('mobile-drawer');
+        if (bd) bd.classList.add('hidden');
+        if (dr) {
+          dr.classList.remove('open');
+          dr.classList.add('closed');
+        }
+      }
+
+      // -----------------------------------------------------------------------
+      // COLLECTIONS & PRODUCT CARDS RENDERING
+      // -----------------------------------------------------------------------
+      function createSvgArtwork(purity) {
+        var strokeCol = purity === 'Silver' ? '#7E8A84' : '#9C6F5C';
+        var fillCol = purity === 'Silver' ? '#E3EAE4' : '#F3E2DF';
+        return (
+          '<svg viewBox="0 0 180 96" style="width:100%; max-width:170px; height:84px; display:block; margin:0 auto;">' +
+          '<rect x="6" y="6" width="168" height="84" rx="14" fill="#FAF7F5" stroke="#E9DFD8"/>' +
+          '<circle cx="90" cy="48" r="24" fill="' + fillCol + '" stroke="' + strokeCol + '" stroke-width="2"/>' +
+          '<polygon points="90,20 97,28 90,36 83,28" fill="#FFFFFF" stroke="' + strokeCol + '" stroke-width="1.5"/>' +
+          '<text x="90" y="52" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="12" font-weight="700" fill="' + strokeCol + '">' + purity + '</text>' +
+          '</svg>'
+        );
+      }
+
+      function renderHomeCollections() {
+        var grid = $('featured-collections-grid');
+        if (!grid) return;
+        var html = '';
+        for (var i = 0; i < COLLECTIONS.length; i++) {
+          var c = COLLECTIONS[i];
+          var filterVal = c.id === 'bridal' ? 'Bridal Heirloom' : (c.id === 'everyday' ? 'Everyday Gold' : 'Silver & Pooja');
+          html += (
+            '<div class="card" style="padding:1.35rem; display:flex; flex-direction:column; justify-content:space-between;">' +
+            '<div>' +
+            '<div class="pill-badge" style="margin-bottom:0.5rem;">' + c.purity + '</div>' +
+            '<h3 class="font-serif-display" style="font-size:1.6rem; font-weight:600; margin:0 0 0.4rem;">' + c.name + '</h3>' +
+            '<p style="font-size:0.86rem; color:var(--ink-charcoal); margin:0 0 1rem;">' + c.desc + '</p>' +
+            '</div>' +
+            '<button type="button" onclick="openCollectionInCatalogue(\'' + filterVal.replace(/'/g, "\\'") + '\')" class="btn btn-outline" style="align-self:flex-start;">Explore Collection →</button>' +
+            '</div>'
+          );
+        }
+        grid.innerHTML = html;
+      }
+
+      function openCollectionInCatalogue(collectionName) {
+        var sel = $('cat-collection');
+        if (sel) sel.value = collectionName;
+        navigateTo('catalogue');
+      }
+
+      function findProductById(id) {
+        for (var i = 0; i < state.products.length; i++) {
+          if (state.products[i].id === id) return state.products[i];
+        }
+        return null;
+      }
+
+      function renderProductCardHtml(p) {
+        var bd = computeBreakdown(p.purity, p.weight, p.stoneValue);
+        var visualHtml = p.photo
+          ? '<img src="' + p.photo + '" alt="' + p.title.replace(/"/g, '&quot;') + '" style="width:100%; height:130px; object-fit:cover; border-radius:0.75rem; border:1px solid var(--border-soft);" />'
+          : createSvgArtwork(p.purity);
+
+        return (
+          '<div class="card" style="padding:1.1rem; display:flex; flex-direction:column; justify-content:space-between; gap:0.75rem;">' +
+          '<div>' +
+          '<div style="margin-bottom:0.7rem;">' + visualHtml + '</div>' +
+          '<div style="display:flex; align-items:center; justify-content:space-between; gap:0.5rem; margin-bottom:0.25rem;">' +
+          '<span class="pill-badge" style="padding:0.18rem 0.55rem; font-size:0.68rem;">' + p.purity + '</span>' +
+          '<span class="tabular-nums" style="font-size:0.76rem; color:var(--ink-muted);">' + Number(p.weight).toFixed(2) + ' g</span>' +
+          '</div>' +
+          '<h4 class="font-serif-display" style="font-size:1.35rem; font-weight:600; margin:0 0 0.2rem; color:var(--ink-obsidian);">' + p.title + '</h4>' +
+          '<div style="font-size:0.74rem; color:var(--ink-muted);">SKU: ' + p.sku + '</div>' +
+          '</div>' +
+          '<div>' +
+          '<div class="tabular-nums" style="font-size:1.15rem; font-weight:700; color:var(--ink-obsidian); margin-bottom:0.6rem;" data-live-price-id="' + p.id + '">' + formatINR(bd.total) + '</div>' +
+          '<div style="display:flex; gap:0.45rem;">' +
+          '<button type="button" onclick="openProductModal(\'' + p.id + '\')" class="btn btn-outline" style="flex:1; padding:0.45rem 0.7rem; min-height:38px; font-size:0.78rem;">Details</button>' +
+          '<button type="button" onclick="addToCart(\'' + p.id + '\')" class="btn btn-primary" style="flex:1; padding:0.45rem 0.7rem; min-height:38px; font-size:0.78rem;">+ Enquire</button>' +
+          '</div>' +
+          '</div>' +
+          '</div>'
+        );
+      }
+
+      function renderHomeFeaturedProducts() {
+        var wrap = $('home-featured-products');
+        if (!wrap) return;
+        var slice = state.products.slice(0, 4);
+        var html = '';
+        for (var i = 0; i < slice.length; i++) {
+          html += renderProductCardHtml(slice[i]);
+        }
+        wrap.innerHTML = html;
+      }
+
+      function renderCatalogueGrid() {
+        var grid = $('catalogue-grid');
+        if (!grid) return;
+        var qEl = $('cat-search');
+        var colEl = $('cat-collection');
+        var purEl = $('cat-purity');
+
+        var q = qEl ? qEl.value.trim().toLowerCase() : '';
+        var col = colEl ? colEl.value : 'ALL';
+        var pur = purEl ? purEl.value : 'ALL';
+
+        var filtered = [];
+        for (var i = 0; i < state.products.length; i++) {
+          var p = state.products[i];
+          if (col !== 'ALL' && p.collection !== col) continue;
+          if (pur !== 'ALL' && p.purity !== pur) continue;
+          if (q) {
+            var hay = (p.title + ' ' + p.sku + ' ' + p.collection + ' ' + p.purity).toLowerCase();
+            if (hay.indexOf(q) === -1) continue;
+          }
+          filtered.push(p);
+        }
+
+        if (filtered.length === 0) {
+          grid.innerHTML = '<div class="card" style="padding:1.5rem; grid-column:1 / -1; text-align:center; color:var(--ink-muted);">No ornaments match your current filter.</div>';
+          return;
+        }
+
+        var html = '';
+        for (var j = 0; j < filtered.length; j++) {
+          html += renderProductCardHtml(filtered[j]);
+        }
+        grid.innerHTML = html;
+      }
+
+      // -----------------------------------------------------------------------
+      // PRODUCT DETAIL MODAL & INQUIRY CART
+      // -----------------------------------------------------------------------
+      function openProductModal(productId) {
+        var p = findProductById(productId);
+        if (!p) return;
+        state.activeProductModalId = p.id;
+
+        var bd = computeBreakdown(p.purity, p.weight, p.stoneValue);
+        setText('pm-badge', p.purity + ' • ' + p.collection);
+        setText('pm-title', p.title);
+        setText('pm-sku', 'SKU: ' + p.sku + ' • Net Weight: ' + Number(p.weight).toFixed(2) + ' g');
+
+        var visWrap = $('pm-visual-wrap');
+        if (visWrap) {
+          visWrap.innerHTML = p.photo
+            ? '<img src="' + p.photo + '" alt="' + p.title.replace(/"/g, '&quot;') + '" style="width:100%; max-height:220px; object-fit:cover; border-radius:0.65rem;" />'
+            : createSvgArtwork(p.purity);
+        }
+
+        var breakupEl = $('pm-breakup');
+        if (breakupEl) {
+          breakupEl.innerHTML =
+            '<div style="display:flex; justify-content:space-between; margin-bottom:0.35rem;"><span>Metal Value (' + Number(p.weight).toFixed(2) + 'g):</span><strong>' + formatINR(bd.metalValue) + '</strong></div>' +
+            '<div style="display:flex; justify-content:space-between; margin-bottom:0.35rem;"><span>Charges (' + bd.extraLabel + '):</span><strong>' + formatINR(bd.extraCharge) + '</strong></div>' +
+            (bd.stone > 0 ? '<div style="display:flex; justify-content:space-between; margin-bottom:0.35rem;"><span>Stone / Setting:</span><strong>' + formatINR(bd.stone) + '</strong></div>' : '') +
+            '<div style="display:flex; justify-content:space-between; margin-bottom:0.5rem;"><span>GST (3%):</span><strong>' + formatINR(bd.gst) + '</strong></div>' +
+            '<div style="display:flex; justify-content:space-between; border-top:1px solid var(--border-soft); padding-top:0.5rem; font-size:1.05rem;"><span>Estimated Total:</span><strong style="color:var(--gold-deep);">' + formatINR(bd.total) + '</strong></div>';
+        }
+
+        var addBtn = $('pm-add-cart-btn');
+        if (addBtn) {
+          addBtn.onclick = function () {
+            addToCart(p.id);
+            closeProductModal();
+          };
+        }
+
+        var waBtn = $('pm-wa-btn');
+        if (waBtn) {
+          waBtn.onclick = function () {
+            requestWhatsAppConfirmation('product', {
+              title: p.title,
+              sku: p.sku,
+              purity: p.purity,
+              weight: p.weight,
+              total: formatINR(bd.total)
+            });
+          };
+        }
+
+        var modal = $('product-modal');
+        if (modal) modal.classList.remove('hidden');
+      }
+
+      function closeProductModal() {
+        var modal = $('product-modal');
+        if (modal) modal.classList.add('hidden');
+        state.activeProductModalId = null;
+      }
+
+      function addToCart(productId) {
+        var p = findProductById(productId);
+        if (!p) return;
+        var found = null;
+        for (var i = 0; i < state.cart.length; i++) {
+          if (state.cart[i].id === productId) {
+            found = state.cart[i];
+            break;
+          }
+        }
+        if (found) {
+          found.qty += 1;
+        } else {
+          state.cart.push({ id: productId, qty: 1 });
+        }
+        persistCart();
+        updateCartBadges();
+        showToast('Added "' + p.title + '" to Enquiry List');
+      }
+
+      function removeFromCart(productId) {
+        var next = [];
+        for (var i = 0; i < state.cart.length; i++) {
+          if (state.cart[i].id !== productId) next.push(state.cart[i]);
+        }
+        state.cart = next;
+        persistCart();
+        updateCartBadges();
+        renderCartModalList();
+      }
+
+      function clearCartItems() {
+        state.cart = [];
+        persistCart();
+        updateCartBadges();
+        renderCartModalList();
+      }
+
+      function updateCartBadges() {
+        var count = 0;
+        for (var i = 0; i < state.cart.length; i++) {
+          count += Number(state.cart[i].qty || 1);
+        }
+        setText('cart-badge', count);
+        setText('drawer-cart-count', count);
+      }
+
+      function openCartModal() {
+        renderCartModalList();
+        var m = $('cart-modal');
+        if (m) m.classList.remove('hidden');
+      }
+
+      function closeCartModal() {
+        var m = $('cart-modal');
+        if (m) m.classList.add('hidden');
+      }
+
+      function renderCartModalList() {
+        var list = $('cart-items-list');
+        if (!list) return;
+        if (state.cart.length === 0) {
+          list.innerHTML = '<div style="text-align:center; padding:1.5rem; color:var(--ink-muted); font-size:0.86rem;">Your enquiry list is empty.</div>';
+          setText('cart-total-amount', '₹0');
+          return;
+        }
+
+        var totalSum = 0;
+        var html = '';
+        for (var i = 0; i < state.cart.length; i++) {
+          var item = state.cart[i];
+          var p = findProductById(item.id);
+          if (!p) continue;
+          var bd = computeBreakdown(p.purity, p.weight, p.stoneValue);
+          var lineTotal = bd.total * item.qty;
+          totalSum += lineTotal;
+
+          html += (
+            '<div class="card-soft" style="padding:0.75rem 0.9rem; display:flex; align-items:center; justify-content:space-between; gap:0.75rem;">' +
+            '<div>' +
+            '<div style="font-weight:700; font-size:0.88rem;">' + p.title + ' (×' + item.qty + ')</div>' +
+            '<div class="tabular-nums" style="font-size:0.76rem; color:var(--ink-muted);">' + p.purity + ' • ' + Number(p.weight).toFixed(2) + 'g • ' + formatINR(lineTotal) + '</div>' +
+            '</div>' +
+            '<button type="button" onclick="removeFromCart(\'' + p.id + '\')" class="btn btn-outline" style="padding:0.3rem 0.6rem; min-height:32px; font-size:0.74rem;">Remove</button>' +
+            '</div>'
+          );
+        }
+
+        list.innerHTML = html;
+        setText('cart-total-amount', formatINR(totalSum));
+      }
+
+      function sendCartOnWhatsApp() {
+        if (state.cart.length === 0) {
+          showToast('Please add at least one piece to your enquiry list.');
+          return;
+        }
+        var lines = ['Hello Jewel Point, I would like to enquire about these pieces:'];
+        var totalSum = 0;
+        for (var i = 0; i < state.cart.length; i++) {
+          var item = state.cart[i];
+          var p = findProductById(item.id);
+          if (!p) continue;
+          var bd = computeBreakdown(p.purity, p.weight, p.stoneValue);
+          var lineTotal = bd.total * item.qty;
+          totalSum += lineTotal;
+          lines.push('• ' + p.title + ' [' + p.sku + ', ' + p.purity + ', ' + Number(p.weight).toFixed(2) + 'g] ×' + item.qty + ' — ' + formatINR(lineTotal));
+        }
+        lines.push('Estimated Total: ' + formatINR(totalSum));
+        lines.push('Clock: ' + formatClockNow());
+        openWaModalWithMessage(lines.join('\n'));
+      }
+
+      // -----------------------------------------------------------------------
+      // WHATSAPP CONFIRMATION & LOCK RATE
+      // -----------------------------------------------------------------------
+      function lockRateOnWhatsApp() {
+        var catEl = $('est-category');
+        var wtEl = $('est-weight');
+        var purity = catEl ? catEl.value : '18ct';
+        var weight = wtEl ? Number(wtEl.value) : 0;
+        var bd = computeBreakdown(purity, weight, 0);
+
+        var msg = [
+          'Hello Jewel Point, please lock / confirm today\'s rate:',
+          'Category: ' + purity,
+          'Net Weight: ' + weight.toFixed(2) + ' g',
+          'Live Estimate: ' + formatINR(bd.total),
+          'Time: ' + formatClockNow()
+        ].join('\n');
+
+        openWaModalWithMessage(msg);
+      }
+
+      function requestWhatsAppConfirmation(kind, payload) {
+        var msg = '';
+        if (kind === 'product' && payload) {
+          msg = [
+            'Hello Jewel Point, I would like details & availability for:',
+            'Ornament: ' + payload.title + ' (' + payload.sku + ')',
+            'Purity & Weight: ' + payload.purity + ' • ' + Number(payload.weight).toFixed(2) + ' g',
+            'Live Estimate: ' + payload.total,
+            'Time: ' + formatClockNow()
+          ].join('\n');
+        } else {
+          msg = 'Hello Jewel Point, I would like assistance regarding ' + ((payload && payload.title) || 'your jewellery & live rates') + '.';
+        }
+        openWaModalWithMessage(msg);
+      }
+
+      function openWaModalWithMessage(message) {
+        var encoded = encodeURIComponent(message);
+        state.pendingWaUrl = 'https://wa.me/919045619410?text=' + encoded;
+        setText('wa-preview-text', message);
+
+        var proceedBtn = $('wa-proceed-btn');
+        if (proceedBtn) {
+          proceedBtn.onclick = function () {
+            try {
+              window.open(state.pendingWaUrl, '_blank', 'noopener,noreferrer');
+            } catch (err) {
+              window.location.href = state.pendingWaUrl;
+            }
+            closeWaConfirmModal();
+          };
+        }
+
+        var cancelBtn = $('wa-cancel-btn');
+        if (cancelBtn) {
+          cancelBtn.onclick = function (ev) {
+            if (ev && typeof ev.preventDefault === 'function') {
+              ev.preventDefault();
+            }
+            closeWaConfirmModal();
+          };
+        }
+
+        var modal = $('wa-confirm-modal');
+        if (modal) modal.classList.remove('hidden');
+      }
+
+      function closeWaConfirmModal() {
+        state.pendingWaUrl = '';
+        var modal = $('wa-confirm-modal');
+        if (modal) modal.classList.add('hidden');
+      }
+
+      // -----------------------------------------------------------------------
+      // APPOINTMENT MODAL (TUESDAY CLOSED VALIDATION)
+      // -----------------------------------------------------------------------
+      function openAppointmentModal() {
+        var dateEl = $('appt-date');
+        var errEl = $('appt-error');
+        if (errEl) errEl.textContent = '';
+        if (dateEl && !dateEl.value) {
+          var d = new Date();
+          d.setDate(d.getDate() + 1);
+          if (d.getDay() === 2) d.setDate(d.getDate() + 1); // Skip Tuesday by default
+          dateEl.value = d.toISOString().split('T')[0];
+        }
+        var modal = $('appointment-modal');
+        if (modal) modal.classList.remove('hidden');
+      }
+
+      function closeAppointmentModal() {
+        var modal = $('appointment-modal');
+        if (modal) modal.classList.add('hidden');
+      }
+
+      function validateAppointmentDate() {
+        var dateEl = $('appt-date');
+        var errEl = $('appt-error');
+        if (!dateEl || !errEl) return true;
+        errEl.textContent = '';
+        if (!dateEl.value) return false;
+        var parts = dateEl.value.split('-');
+        if (parts.length !== 3) return false;
+        var dt = new Date(Number(parts[0]), Number(parts[1]) - 1, Number(parts[2]));
+        if (dt.getDay() === 2) {
+          errEl.textContent = 'Showroom is closed every Tuesday. Please select Wednesday to Monday.';
+          return false;
+        }
+        return true;
+      }
+
+      function submitAppointmentForm(e) {
+        e.preventDefault();
+        if (!validateAppointmentDate()) return;
+
+        var nameVal = ($('appt-name') && $('appt-name').value.trim()) || 'Guest';
+        var phoneVal = ($('appt-phone') && $('appt-phone').value.trim()) || '';
+        var dateVal = ($('appt-date') && $('appt-date').value) || '';
+        var slotVal = ($('appt-slot') && $('appt-slot').value) || '';
+
+        var msg = [
+          'Hello Jewel Point, Private Viewing Request:',
+          'Name: ' + nameVal,
+          'Phone: ' + phoneVal,
+          'Date: ' + dateVal,
+          'Slot: ' + slotVal
+        ].join('\n');
+
+        closeAppointmentModal();
+        openWaModalWithMessage(msg);
+      }
+
+      // -----------------------------------------------------------------------
+      // STORE ADMIN OTP LOGIN (REGISTERED MOBILE: 9837335610)
+      // -----------------------------------------------------------------------
+      var REGISTERED_ADMIN_MOBILE = '9837335610';
+      var activeAdminOtp = '';
+      var otpResendTimerId = null;
+      var otpResendSeconds = 0;
+
+      function normalizeIndianMobile(raw) {
+        var digits = String(raw || '').replace(/\D/g, '');
+        if (digits.length === 12 && digits.indexOf('91') === 0) {
+          digits = digits.slice(2);
+        } else if (digits.length === 11 && digits.indexOf('0') === 0) {
+          digits = digits.slice(1);
+        }
+        return digits;
+      }
+
+      function generateSixDigitOtp() {
+        var code = Math.floor(100000 + Math.random() * 900000);
+        return String(code);
+      }
+
+      function clearOtpTimer() {
+        if (otpResendTimerId !== null) {
+          clearInterval(otpResendTimerId);
+          otpResendTimerId = null;
+        }
+      }
+
+      function startOtpResendCountdown() {
+        clearOtpTimer();
+        otpResendSeconds = 30;
+        var btn = $('otp-resend-btn');
+        if (btn) {
+          btn.disabled = true;
+          btn.textContent = 'Resend OTP in 30s';
+        }
+
+        otpResendTimerId = setInterval(function () {
+          otpResendSeconds -= 1;
+          var resendBtn = $('otp-resend-btn');
+          if (!resendBtn) {
+            clearOtpTimer();
+            return;
+          }
+          if (otpResendSeconds <= 0) {
+            clearOtpTimer();
+            resendBtn.disabled = false;
+            resendBtn.textContent = 'Resend OTP';
+          } else {
+            resendBtn.disabled = true;
+            resendBtn.textContent = 'Resend OTP in ' + otpResendSeconds + 's';
+          }
+        }, 1000);
+      }
+
+      function getOtpBoxInputs() {
+        return document.querySelectorAll('#otp-boxes-wrap .otp-digit-input');
+      }
+
+      function clearOtpBoxes() {
+        var boxes = getOtpBoxInputs();
+        for (var i = 0; i < boxes.length; i++) {
+          boxes[i].value = '';
+        }
+      }
+
+      function readOtpFromBoxes() {
+        var boxes = getOtpBoxInputs();
+        var val = '';
+        for (var i = 0; i < boxes.length; i++) {
+          val += String(boxes[i].value || '').trim();
+        }
+        return val;
+      }
+
+      function setupOtpBoxesBehavior() {
+        var boxes = getOtpBoxInputs();
+        for (var i = 0; i < boxes.length; i++) {
+          (function (index, box) {
+            box.addEventListener('input', function () {
+              var cleaned = String(box.value || '').replace(/\D/g, '');
+              box.value = cleaned ? cleaned.charAt(0) : '';
+              setText('otp-verify-error', '');
+              if (box.value && index < boxes.length - 1) {
+                boxes[index + 1].focus();
+              }
+            });
+
+            box.addEventListener('keydown', function (ev) {
+              if (ev.key === 'Backspace' && !box.value && index > 0) {
+                boxes[index - 1].focus();
+                boxes[index - 1].value = '';
+              }
+            });
+
+            box.addEventListener('paste', function (ev) {
+              ev.preventDefault();
+              var pasted = '';
+              if (ev.clipboardData && typeof ev.clipboardData.getData === 'function') {
+                pasted = ev.clipboardData.getData('text');
+              }
+              var digits = String(pasted || '').replace(/\D/g, '').slice(0, 6);
+              if (!digits) return;
+              for (var j = 0; j < boxes.length; j++) {
+                boxes[j].value = digits[j] || '';
+              }
+              var focusIdx = Math.min(digits.length, boxes.length - 1);
+              boxes[focusIdx].focus();
+              setText('otp-verify-error', '');
+            });
+          })(i, boxes[i]);
+        }
+      }
+
+      function openAdminOtpModal() {
+        clearOtpTimer();
+        activeAdminOtp = '';
+        clearOtpBoxes();
+        setText('otp-phone-error', '');
+        setText('otp-verify-error', '');
+
+        var phoneInput = $('admin-otp-phone');
+        if (phoneInput) {
+          phoneInput.value = '';
+        }
+
+        var stepPhone = $('otp-step-phone');
+        var stepVerify = $('otp-step-verify');
+        if (stepPhone) stepPhone.classList.remove('hidden');
+        if (stepVerify) stepVerify.classList.add('hidden');
+
+        var modal = $('otp-modal');
+        if (modal) modal.classList.remove('hidden');
+        if (phoneInput) {
+          setTimeout(function () {
+            phoneInput.focus();
+          }, 40);
+        }
+      }
+
+      function closeAdminOtpModal() {
+        clearOtpTimer();
+        activeAdminOtp = '';
+        clearOtpBoxes();
+        var modal = $('otp-modal');
+        if (modal) modal.classList.add('hidden');
+      }
+
+      function clearOtpPhoneError() {
+        setText('otp-phone-error', '');
+      }
+
+      function issueAndDispatchAdminOtp() {
+        activeAdminOtp = generateSixDigitOtp();
+        setText('simulated-sms-otp', activeAdminOtp);
+        clearOtpBoxes();
+        setText('otp-verify-error', '');
+
+        var stepPhone = $('otp-step-phone');
+        var stepVerify = $('otp-step-verify');
+        if (stepPhone) stepPhone.classList.add('hidden');
+        if (stepVerify) stepVerify.classList.remove('hidden');
+
+        startOtpResendCountdown();
+        showToast('SMS sent to +91 9837335610 • Your Jewel Point Admin OTP is ' + activeAdminOtp);
+
+        var boxes = getOtpBoxInputs();
+        if (boxes && boxes[0]) {
+          setTimeout(function () {
+            boxes[0].focus();
+          }, 40);
+        }
+      }
+
+      function handleSendAdminOtp(e) {
+        if (e && typeof e.preventDefault === 'function') {
+          e.preventDefault();
+        }
+        var phoneInput = $('admin-otp-phone');
+        var normalized = normalizeIndianMobile(phoneInput ? phoneInput.value : '');
+
+        if (normalized !== REGISTERED_ADMIN_MOBILE) {
+          setText('otp-phone-error', 'Unregistered number. Only registered mobile 9837335610 is authorized.');
+          return;
+        }
+
+        if (phoneInput) {
+          phoneInput.value = REGISTERED_ADMIN_MOBILE;
+        }
+        issueAndDispatchAdminOtp();
+      }
+
+      function resendAdminOtp() {
+        if (otpResendSeconds > 0) return;
+        issueAndDispatchAdminOtp();
+      }
+
+      function backToOtpPhoneStep() {
+        clearOtpTimer();
+        activeAdminOtp = '';
+        clearOtpBoxes();
+        setText('otp-verify-error', '');
+        var stepPhone = $('otp-step-phone');
+        var stepVerify = $('otp-step-verify');
+        if (stepVerify) stepVerify.classList.add('hidden');
+        if (stepPhone) stepPhone.classList.remove('hidden');
+      }
+
+      function autoFillDemoOtp() {
+        if (!activeAdminOtp) return;
+        var boxes = getOtpBoxInputs();
+        for (var i = 0; i < boxes.length; i++) {
+          boxes[i].value = activeAdminOtp.charAt(i) || '';
+        }
+        setText('otp-verify-error', '');
+      }
+
+      function handleVerifyAdminOtp(e) {
+        if (e && typeof e.preventDefault === 'function') {
+          e.preventDefault();
+        }
+        var code = readOtpFromBoxes();
+        if (code.length < 6) {
+          setText('otp-verify-error', 'Please enter all 6 digits of the OTP.');
+          return;
+        }
+        if (!activeAdminOtp || code !== activeAdminOtp) {
+          setText('otp-verify-error', 'Invalid OTP. Please check the code sent to +91 9837335610.');
+          return;
+        }
+
+        state.adminUnlocked = true;
+        closeAdminOtpModal();
+        navigateTo('admin');
+        showToast('Store Admin unlocked via OTP (+91 9837335610)');
+      }
+
+      function lockStoreAdmin() {
+        state.adminUnlocked = false;
+        navigateTo('home');
+        showToast('Store Admin locked');
+      }
+
+      // -----------------------------------------------------------------------
+      // STORE ADMIN RATE & PHOTO INVENTORY MANAGEMENT
+      // -----------------------------------------------------------------------
+      function populateAdminInputs() {
+        var r24 = $('admin-rate-24k');
+        var r18 = $('admin-rate-18k');
+        var rSlv = $('admin-rate-silver');
+        if (r24) r24.value = Math.round(state.baseRates.gold24Per10g);
+        if (r18) r18.value = Math.round(state.baseRates.gold18Per10g);
+        if (rSlv) rSlv.value = Math.round(state.baseRates.silverPerKg);
+      }
+
+      function saveAdminRateOverrides() {
+        var v24 = Number($('admin-rate-24k') && $('admin-rate-24k').value);
+        var v18 = Number($('admin-rate-18k') && $('admin-rate-18k').value);
+        var vSlv = Number($('admin-rate-silver') && $('admin-rate-silver').value);
+
+        if (v24 > 0) state.baseRates.gold24Per10g = v24;
+        if (v18 > 0) state.baseRates.gold18Per10g = v18;
+        if (vSlv > 0) state.baseRates.silverPerKg = vSlv;
+
+        state.liveRates.gold24Per10g = state.baseRates.gold24Per10g;
+        state.liveRates.gold18Per10g = state.baseRates.gold18Per10g;
+        state.liveRates.silverPerKg = state.baseRates.silverPerKg;
+
+        persistBaseRates();
+        applyRateTextToDom();
+        renderAdminInventory();
+        showToast('Updated bullion base rates');
+      }
+
+      function resetAdminRatesToDefault() {
+        state.baseRates.gold24Per10g = DEFAULT_RATES.gold24Per10g;
+        state.baseRates.gold18Per10g = DEFAULT_RATES.gold18Per10g;
+        state.baseRates.silverPerKg = DEFAULT_RATES.silverPerKg;
+
+        state.liveRates.gold24Per10g = DEFAULT_RATES.gold24Per10g;
+        state.liveRates.gold18Per10g = DEFAULT_RATES.gold18Per10g;
+        state.liveRates.silverPerKg = DEFAULT_RATES.silverPerKg;
+
+        persistBaseRates();
+        populateAdminInputs();
+        applyRateTextToDom();
+        renderAdminInventory();
+        showToast('Reset to Aligarh spot rates');
+      }
+
+      function handlePhotoUpload(inputEl) {
+        if (!inputEl || !inputEl.files || !inputEl.files[0]) return;
+        var file = inputEl.files[0];
+        var reader = new FileReader();
+
+        reader.onload = function (ev) {
+          var img = new Image();
+          img.onload = function () {
+            var maxSide = 840;
+            var w = img.width;
+            var h = img.height;
+            if (w > maxSide || h > maxSide) {
+              if (w >= h) {
+                h = Math.round((h * maxSide) / w);
+                w = maxSide;
+              } else {
+                w = Math.round((w * maxSide) / h);
+                h = maxSide;
+              }
+            }
+            var canvas = document.createElement('canvas');
+            canvas.width = w;
+            canvas.height = h;
+            var ctx = canvas.getContext('2d');
+            if (ctx) {
+              ctx.drawImage(img, 0, 0, w, h);
+              var compressed = canvas.toDataURL('image/jpeg', 0.82);
+              setUploadedPhotoPreview(compressed);
+            }
+          };
+          img.src = ev.target.result;
+        };
+
+        reader.readAsDataURL(file);
+      }
+
+      function setUploadedPhotoPreview(dataUrl) {
+        var hiddenEl = $('admin-uploaded-photo');
+        var wrapEl = $('admin-photo-preview-wrap');
+        var imgEl = $('admin-photo-preview');
+        if (hiddenEl) hiddenEl.value = dataUrl || '';
+        if (dataUrl) {
+          if (imgEl) imgEl.src = dataUrl;
+          if (wrapEl) wrapEl.classList.remove('hidden');
+        } else {
+          if (imgEl) imgEl.src = '';
+          if (wrapEl) wrapEl.classList.add('hidden');
+        }
+      }
+
+      function clearUploadedPhoto() {
+        var fileInput = $('admin-photo-file');
+        if (fileInput) fileInput.value = '';
+        setUploadedPhotoPreview('');
+      }
+
+      function resetAdminProductForm() {
+        var form = $('admin-product-form');
+        if (form) form.reset();
+        var editId = $('admin-edit-id');
+        if (editId) editId.value = '';
+        setText('admin-form-title', 'Add New Jewellery Piece');
+        clearUploadedPhoto();
+      }
+
+      function handleAdminProductSubmit(e) {
+        if (e && typeof e.preventDefault === 'function') {
+          e.preventDefault();
+        }
+
+        try {
+          var editIdEl = $('admin-edit-id');
+          var titleEl = $('admin-prod-title');
+          var skuEl = $('admin-prod-sku');
+          var colEl = $('admin-prod-collection');
+          var purEl = $('admin-prod-purity');
+          var wtEl = $('admin-prod-weight');
+          var stoneEl = $('admin-prod-stone');
+          var photoEl = $('admin-uploaded-photo');
+
+          var editId = editIdEl ? String(editIdEl.value || '').trim() : '';
+          var title = titleEl ? String(titleEl.value || '').trim() : '';
+          var sku = skuEl ? String(skuEl.value || '').trim() : '';
+          var collection = colEl ? String(colEl.value || 'Everyday Gold').trim() : 'Everyday Gold';
+          var purity = purEl ? String(purEl.value || '18ct').trim() : '18ct';
+          var rawWeight = wtEl ? parseFloat(wtEl.value) : NaN;
+          var weight = (!isNaN(rawWeight) && isFinite(rawWeight) && rawWeight > 0) ? Number(rawWeight.toFixed(2)) : 10.0;
+          var rawStone = stoneEl ? parseFloat(stoneEl.value) : 0;
+          var stoneValue = (!isNaN(rawStone) && isFinite(rawStone) && rawStone >= 0) ? Math.round(rawStone) : 0;
+          var photo = photoEl ? String(photoEl.value || '') : '';
+
+          if (!title) {
+            title = 'Hallmarked ' + purity + ' Ornament';
+          }
+          if (!sku) {
+            sku = 'JP-' + purity.toUpperCase().replace(/\s+/g, '') + '-' + String(Date.now()).slice(-4);
+          }
+
+          if (editId) {
+            var existing = findProductById(editId);
+            if (existing) {
+              existing.title = title;
+              existing.sku = sku;
+              existing.collection = collection;
+              existing.purity = purity;
+              existing.weight = weight;
+              existing.stoneValue = stoneValue;
+              existing.photo = photo;
+              showToast('Saved changes to "' + title + '"');
+            } else {
+              state.products.unshift({
+                id: 'jp-' + Date.now() + '-' + Math.floor(Math.random() * 1000),
+                title: title,
+                sku: sku,
+                collection: collection,
+                purity: purity,
+                weight: weight,
+                stoneValue: stoneValue,
+                photo: photo
+              });
+              showToast('Added "' + title + '" to live catalogue');
+            }
+          } else {
+            state.products.unshift({
+              id: 'jp-' + Date.now() + '-' + Math.floor(Math.random() * 1000),
+              title: title,
+              sku: sku,
+              collection: collection,
+              purity: purity,
+              weight: weight,
+              stoneValue: stoneValue,
+              photo: photo
+            });
+            showToast('Added "' + title + '" to live catalogue');
+          }
+
+          state.pendingDeleteId = null;
+          persistProducts();
+          renderHomeFeaturedProducts();
+          renderCatalogueGrid();
+          renderAdminInventory();
+          applyRateTextToDom();
+          resetAdminProductForm();
+        } catch (err) {
+          showToast('Could not save article. Please check inputs.');
+        }
+      }
+
+      function editAdminProduct(id) {
+        var p = findProductById(id);
+        if (!p) return;
+        state.pendingDeleteId = null;
+        if ($('admin-edit-id')) $('admin-edit-id').value = p.id;
+        if ($('admin-prod-title')) $('admin-prod-title').value = p.title;
+        if ($('admin-prod-sku')) $('admin-prod-sku').value = p.sku;
+        if ($('admin-prod-collection')) $('admin-prod-collection').value = p.collection;
+        if ($('admin-prod-purity')) $('admin-prod-purity').value = p.purity;
+        if ($('admin-prod-weight')) $('admin-prod-weight').value = p.weight;
+        if ($('admin-prod-stone')) $('admin-prod-stone').value = p.stoneValue || 0;
+        setUploadedPhotoPreview(p.photo || '');
+        setText('admin-form-title', 'Edit Jewellery Piece (' + p.sku + ')');
+        renderAdminInventory();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      function requestDeleteAdminProduct(id) {
+        if (!findProductById(id)) return;
+        state.pendingDeleteId = id;
+        renderAdminInventory();
+        showToast('Tap "Confirm Delete" to remove this piece');
+      }
+
+      function cancelDeleteAdminProduct() {
+        state.pendingDeleteId = null;
+        renderAdminInventory();
+      }
+
+      function deleteAdminProduct(id) {
+        try {
+          var targetId = id || state.pendingDeleteId;
+          if (!targetId) return;
+
+          var targetObj = findProductById(targetId);
+          var removedTitle = targetObj ? targetObj.title : 'Ornament';
+
+          var next = [];
+          for (var i = 0; i < state.products.length; i++) {
+            if (state.products[i].id !== targetId) {
+              next.push(state.products[i]);
+            }
+          }
+
+          state.products = next;
+          if (state.pendingDeleteId === targetId) {
+            state.pendingDeleteId = null;
+          }
+
+          var nextCart = [];
+          for (var c = 0; c < state.cart.length; c++) {
+            if (state.cart[c].id !== targetId) {
+              nextCart.push(state.cart[c]);
+            }
+          }
+          state.cart = nextCart;
+          persistCart();
+          updateCartBadges();
+
+          persistProducts();
+          renderHomeFeaturedProducts();
+          renderCatalogueGrid();
+          renderAdminInventory();
+          applyRateTextToDom();
+          showToast('Deleted "' + removedTitle + '"');
+        } catch (err) {
+          showToast('Error deleting article');
+        }
+      }
+
+      function renderAdminInventory() {
+        var tbody = $('admin-inventory-tbody');
+        if (!tbody) return;
+
+        if (state.products.length === 0) {
+          tbody.innerHTML = '<tr><td colspan="5" style="padding:1rem; text-align:center; color:var(--ink-muted);">No jewellery articles in inventory. Add a piece above.</td></tr>';
+          return;
+        }
+
+        var html = '';
+        for (var i = 0; i < state.products.length; i++) {
+          var p = state.products[i];
+          var bd = computeBreakdown(p.purity, p.weight, p.stoneValue);
+          var isConfirming = (state.pendingDeleteId === p.id);
+
+          var actionButtons = isConfirming
+            ? (
+              '<button type="button" onclick="deleteAdminProduct(\'' + p.id + '\')" class="btn btn-gold" style="padding:0.3rem 0.65rem; min-height:32px; font-size:0.74rem; margin-right:0.3rem;">Confirm Delete</button>' +
+              '<button type="button" onclick="cancelDeleteAdminProduct()" class="btn btn-outline" style="padding:0.3rem 0.55rem; min-height:32px; font-size:0.74rem;">Cancel</button>'
+            )
+            : (
+              '<button type="button" onclick="editAdminProduct(\'' + p.id + '\')" class="btn btn-outline" style="padding:0.3rem 0.65rem; min-height:32px; font-size:0.75rem; margin-right:0.35rem;">Edit</button>' +
+              '<button type="button" onclick="requestDeleteAdminProduct(\'' + p.id + '\')" class="btn btn-outline" style="padding:0.3rem 0.65rem; min-height:32px; font-size:0.75rem; color:var(--crimson);">Delete</button>'
+            );
+
+          html += (
+            '<tr style="border-bottom:1px solid var(--border-soft);' + (isConfirming ? ' background-color:#FDF2F2;' : '') + '">' +
+            '<td style="padding:0.65rem;"><strong>' + p.title + '</strong><br/><span style="font-size:0.74rem; color:var(--ink-muted);">' + p.sku + '</span></td>' +
+            '<td style="padding:0.65rem;">' + p.purity + '</td>' +
+            '<td style="padding:0.65rem;">' + Number(p.weight).toFixed(2) + ' g</td>' +
+            '<td style="padding:0.65rem; font-weight:700;">' + formatINR(bd.total) + '</td>' +
+            '<td style="padding:0.65rem; text-align:right; white-space:nowrap;">' +
+            actionButtons +
+            '</td>' +
+            '</tr>'
+          );
+        }
+        tbody.innerHTML = html;
+      }
+
+      // -----------------------------------------------------------------------
+      // EXPOSE REQUIRED GLOBAL HANDLERS & START SINGLE 1000ms TICKER
+      // -----------------------------------------------------------------------
+      window.navigateTo = navigateTo;
+      window.navigateBackToHome = navigateBackToHome;
+      window.openGuideSection = openGuideSection;
+      window.scrollToGuideBlock = scrollToGuideBlock;
+      window.openDrawer = openDrawer;
+      window.closeDrawer = closeDrawer;
+      window.calculateQuickEstimate = calculateQuickEstimate;
+      window.lockRateOnWhatsApp = lockRateOnWhatsApp;
+      window.requestWhatsAppConfirmation = requestWhatsAppConfirmation;
+      window.openCollectionInCatalogue = openCollectionInCatalogue;
+      window.openProductModal = openProductModal;
+      window.closeProductModal = closeProductModal;
+      window.addToCart = addToCart;
+      window.removeFromCart = removeFromCart;
+      window.clearCartItems = clearCartItems;
+      window.openCartModal = openCartModal;
+      window.closeCartModal = closeCartModal;
+      window.sendCartOnWhatsApp = sendCartOnWhatsApp;
+      window.openAppointmentModal = openAppointmentModal;
+      window.closeAppointmentModal = closeAppointmentModal;
+      window.validateAppointmentDate = validateAppointmentDate;
+      window.submitAppointmentForm = submitAppointmentForm;
+      window.closeWaConfirmModal = closeWaConfirmModal;
+      window.openAdminOtpModal = openAdminOtpModal;
+      window.closeAdminOtpModal = closeAdminOtpModal;
+      window.clearOtpPhoneError = clearOtpPhoneError;
+      window.handleSendAdminOtp = handleSendAdminOtp;
+      window.resendAdminOtp = resendAdminOtp;
+      window.backToOtpPhoneStep = backToOtpPhoneStep;
+      window.autoFillDemoOtp = autoFillDemoOtp;
+      window.handleVerifyAdminOtp = handleVerifyAdminOtp;
+      window.lockStoreAdmin = lockStoreAdmin;
+      window.saveAdminRateOverrides = saveAdminRateOverrides;
+      window.resetAdminRatesToDefault = resetAdminRatesToDefault;
+      window.handlePhotoUpload = handlePhotoUpload;
+      window.clearUploadedPhoto = clearUploadedPhoto;
+      window.resetAdminProductForm = resetAdminProductForm;
+      window.handleAdminProductSubmit = handleAdminProductSubmit;
+      window.editAdminProduct = editAdminProduct;
+      window.requestDeleteAdminProduct = requestDeleteAdminProduct;
+      window.cancelDeleteAdminProduct = cancelDeleteAdminProduct;
+      window.deleteAdminProduct = deleteAdminProduct;
+
+      function init() {
+        try {
+          loadSavedState();
+        } catch (errLoad) {
+          // Continue with in-memory defaults
+        }
+
+        try {
+          setupOtpBoxesBehavior();
+          setText('footer-year', new Date().getFullYear());
+          renderHomeCollections();
+          renderHomeFeaturedProducts();
+          updateCartBadges();
+          applyRateTextToDom();
+          tickSecond();
+
+          // Resolve direct URL / hash route safely on initial load
+          var initialRoute = resolveInitialRouteFromLocation();
+          if (initialRoute.view === 'admin' && !state.adminUnlocked) {
+            navigateTo('home', null, false);
+            openAdminOtpModal();
+          } else if (initialRoute.view !== 'home' || initialRoute.anchor) {
+            navigateTo(initialRoute.view, initialRoute.anchor, false);
+          } else {
+            navigateTo('home', null, false);
+          }
+        } catch (errInit) {
+          var homeFallback = $('view-home');
+          if (homeFallback) homeFallback.classList.remove('hidden');
+        }
+
+        var expectedNext = Date.now() + 1000;
+        function scheduleNextTick() {
+          var delay = Math.max(250, expectedNext - Date.now());
+          setTimeout(function () {
+            try {
+              tickSecond();
+            } catch (errTick) {
+              // Keep scheduler resilient
+            }
+            expectedNext = Date.now() + 1000;
+            scheduleNextTick();
+          }, delay);
+        }
+        scheduleNextTick();
+      }
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', init);
+      } else {
+        init();
+      }
+    })();
+  </script>
+</body>
+</html>
